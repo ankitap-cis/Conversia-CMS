@@ -1,6 +1,7 @@
 'use client';
 
 import { ChevronDown } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { memo, useCallback, useEffect, useRef, useState } from 'react';
 
@@ -15,46 +16,46 @@ const PLATFORM = {
         {
             title: 'Prepare',
             items: [
-                ['Pre-Call Plan', '/pre-call-plan', 'Plan the next meeting'],
-                ['Conversational Learning', '#conversational-learning', 'Learn what matters'],
-                ['Field Intelligence', '#field-intelligence', 'Research accounts and stakeholders'],
-                ['Analyst', '#analyst', 'Make sense of complex data'],
+                ['Pre-Call Plan', '/prepare/pre-call-plan', 'Plan the next meeting'],
+                ['Conversational Learning', '/prepare/conversational-learning', 'Learn what matters'],
+                ['Field Intelligence', '/prepare/field-intelligence', 'Research accounts and stakeholders'],
+                ['Analyst', '/prepare/analyst', 'Make sense of complex data'],
             ],
         },
         {
             title: 'Practice',
-            items: [['Role Play & Coaching', '#role-play-coaching', 'Rehearse with instant feedback']],
+        items: [['Role Play & Coaching', '/practice/role-play-coaching', 'Rehearse with instant feedback']],
         },
         {
             title: 'Perform',
             items: [
-                ['Private Chat & Prompt Library', '#private-chat-prompt-library', 'Get company-grounded answers'],
-                ['Customer Communications', '#customer-communications', 'Draft outreach and follow-up'],
+                ['Private Chat & Prompt Library', '/perform/private-chat-prompt-library', 'Get company-grounded answers'],
+                ['Customer Communications', '/perform/customer-communications', 'Draft outreach and follow-up'],
             ],
         },
         {
             title: 'Enable',
             tone: 'light',
-            items: [['Content Creator', '#content-creator', 'Draft approved content']],
+            items: [['Content Creator', '/enable/content-creator', 'Draft approved content']],
         },
     ],
-    foot: { text: 'Powered by Company Intelligence', label: 'Company Intelligence System', href: '#company-intelligence-system' },
+    foot: { text: 'Powered by Company Intelligence', label: 'Company Intelligence System', href: '/platform/company-intelligence-system' },
 };
 
 const SOLUTIONS = {
     intro: 'Start with the commercial priority, then put company intelligence to work.',
     priorities: [
-        ['Scale Proven Practices', '#scale-proven-practices', 'Make what works repeatable'],
-        ['Ramp New Hires Faster', '#ramp-new-hires-faster', 'Reach readiness sooner'],
-        ['Maximize Launch Impact', '#maximize-launch-impact', 'Turn launches into field action'],
-        ['Sharpen Customer Conversations', '#sharpen-customer-conversations', 'Prepare and follow through better'],
-        ['Free Up Selling Time', '#free-up-selling-time', 'Cut repetitive work'],
-        ['Expand Commercial Capacity', '#expand-commercial-capacity', 'Do more without more headcount'],
+        ['Scale Proven Practices', '/solutions/scale-proven-practices', 'Make what works repeatable'],
+        ['Ramp New Hires Faster', '/solutions/ramp-new-hires-faster', 'Reach readiness sooner'],
+        ['Maximize Launch Impact', '/solutions/maximize-launch-impact', 'Turn launches into field action'],
+        ['Sharpen Customer Conversations', '/solutions/sharpen-customer-conversations', 'Prepare and follow through better'],
+        ['Free Up Selling Time', '/solutions/free-up-selling-time', 'Cut repetitive work'],
+        ['Expand Commercial Capacity', '/solutions/expand-commercial-capacity', 'Do more without more headcount'],
     ],
     roles: [
-        ['Sales Leaders', '#sales-leaders'],
-        ['Marketing', '#marketing'],
-        ['Enablement & Training', '#enablement-training'],
+        ['Sales Leaders', '/solutions/sales-leaders'],
+        ['Marketing', '/solutions/marketing'],
+        ['Enablement & Training', '/solutions/enablement-training'],
     ],
 };
 
@@ -75,9 +76,10 @@ const MEGA_TRIGGERS = [
 ];
 
 const PLAIN_LINKS = [
-    { label: 'Pricing', href: '#pricing-page' },
-    { label: 'Resources', href: '#resources' },
-    { label: 'About', href: '#about-page' },
+    { label: 'Pricing', href: '/pricing' },
+    { label: 'Resources', href: '/resources' },
+    { label: 'Blogs', href: '/resources#blogs' },
+    { label: 'About', href: '/about' },
 ];
 
 const LOGIN_URL = 'https://app.conversia-ai.io/auth/login';
@@ -253,12 +255,9 @@ const MegaPanel = memo(function MegaPanel({ active, onNavigate }) {
 
 const Logo = memo(function Logo() {
     return (
-        <a className="flex items-center gap-2" href="#top" aria-label="Conversia AI home">
-            <svg className="h-8 w-7 text-brand-purple" viewBox="0 0 2122 2268" aria-hidden="true" focusable="false">
-                <use href="#cv-mark" />
-            </svg>
-            <span className="font-serif text-2xl font-medium text-brand-purple">Conversia AI</span>
-        </a>
+        <Link className="flex items-center gap-2" href="/" aria-label="Conversia AI home">
+            <Image src="/conversia-logo.png" width={266} height={64} alt="" priority className="h-auto w-[148px]" />
+        </Link>
     );
 });
 
@@ -266,7 +265,7 @@ const Logo = memo(function Logo() {
 /* Header                                                              */
 /* ------------------------------------------------------------------ */
 
-export default function Header({ ctaHref = '#get-started', isScrolled = false }) {
+export default function Header({ ctaHref = '/contact?intent=demo&source=header&section=header', isScrolled = false }) {
     const [openMega, setOpenMega] = useState(null); // 'platform' | 'solutions' | 'services' | null
     const [isDrawerOpen, setIsDrawerOpen] = useState(false);
     const headerRef = useRef(null);
@@ -395,7 +394,7 @@ export default function Header({ ctaHref = '#get-started', isScrolled = false })
                         <DrawerSection title="Platform" href="/platform" items={PLATFORM.groups.flatMap((g) => g.items)} />
                         <DrawerSection
                             title="Solutions"
-                            href="#scale-proven-practices"
+                            href="/solutions/scale-proven-practices"
                             items={[...SOLUTIONS.priorities, ...SOLUTIONS.roles]}
                         />
                         <DrawerSection title="Services" href="#services-page" items={SERVICES.items} />

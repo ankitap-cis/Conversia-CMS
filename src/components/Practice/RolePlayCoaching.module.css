@@ -1,0 +1,172 @@
+.scope :global(.fb) {
+  display: grid;
+  gap: 0.45rem;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-card);
+  background: #fff;
+  padding: 0.85rem 1rem;
+  color: rgb(27 21 48 / 0.85);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.scope :global(.ok) {
+  color: #14734b;
+  font-weight: 700;
+}
+
+.scope :global(.try) {
+  color: var(--color-brand-rust);
+  font-weight: 700;
+}
+
+.scope :global(.steps.centered) {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.scope :global(.ci-strip) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1rem;
+  margin: 2rem auto 0;
+  border: 1px solid rgb(201 138 18 / 0.22);
+  border-radius: 0.625rem;
+  background: #fbf3df;
+  padding: 0.65rem 1rem;
+  text-align: center;
+}
+
+.scope :global(.ci-l) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #8a5d00;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.scope :global(.ci-l svg) {
+  width: 1rem;
+  height: 1rem;
+}
+
+.scope :global(.ci-strip ul) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 0.5rem;
+}
+
+.scope :global(.ci-strip li) {
+  color: #2a1e05;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.scope :global(.ci-strip li.em) {
+  border-radius: 0.2rem;
+  background: rgb(242 193 78 / 0.45);
+  padding-inline: 0.3rem;
+  color: #2a1e05;
+  font-weight: 700;
+}
+
+.scope :global(.ci-strip li + li)::before {
+  margin-right: 0.5rem;
+  color: #c98a12;
+  content: "·";
+}
+
+.scope :global(.rp-proof-grid) {
+  width: min(100%, 45rem);
+  margin-inline: auto;
+}
+
+.scope :global(#rp-proof .sh) {
+  width: 100%;
+  max-width: none;
+}
+
+.scope :global(#rp-proof .sh h2) {
+  width: 100%;
+}
+
+.scope :global(.ccol > p) {
+  color: rgb(27 21 48 / 0.8);
+  font-size: 0.9375rem;
+}
+
+.scope :global(.ccol.pathcol > div) {
+  margin-top: 0.25rem;
+}
+
+.scope :global(.ex-l) {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--color-brand-ink);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.scope :global(.path-out) {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: auto;
+  border-top: 1px solid var(--color-border-default);
+  padding-top: 1rem;
+  color: var(--color-brand-ink);
+  font-weight: 700;
+}
+
+.scope :global(.path-out svg) {
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 auto;
+  color: var(--color-brand-rust);
+}
+
+.scope :global(.ccol.aud .eyebrow) {
+  color: var(--color-brand-rust);
+}
+
+.scope :global(.ccol.aud h3) {
+  color: var(--color-brand-purple);
+  font-size: 1.125rem;
+}
+
+.scope :global(.center-text) {
+  max-width: 42rem;
+  margin: 1.5rem auto 0;
+  text-align: center;
+}
+
+.scope :global(.body-sm) {
+  font-size: 0.875rem;
+}
+
+@media (min-width: 48rem) {
+  .scope :global(.steps.centered .step) {
+    justify-items: center;
+  }
+
+  .scope :global(.steps.centered .snum) {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .scope :global(.steps.centered .step::before) {
+    left: 50%;
+    right: -50%;
+  }
+
+  .scope :global(.compare) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}

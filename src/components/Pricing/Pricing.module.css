@@ -1,0 +1,70 @@
+.page { isolation: isolate; }
+.hero { padding-block: 3.5rem 4rem; }
+.hero h1 { max-width: 54rem; margin-top: 0.75rem; }
+.hero > div > p:global(.lead) { max-width: 42rem; margin-block: 1rem 1.5rem; }
+.plans { display: grid; align-items: start; gap: 1.5rem; }
+.plan { display: flex; flex-direction: column; border: 1px solid var(--color-border-default); border-radius: 0.75rem; background: white; box-shadow: var(--shadow-card); }
+.standard { border: 2px solid var(--color-brand-purple); }
+.planHeader { padding: 1.5rem 1.5rem 1rem; }
+.badge { display: inline-block; border-radius: 999px; background: var(--color-surface-tint); padding: 0.25rem 0.75rem; color: var(--color-brand-purple); font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+.planHeader h3 { margin-top: 0.75rem; color: var(--color-brand-purple); font-family: var(--font-display); font-size: 2rem; font-weight: 400; }
+.planHeader p { margin-top: 0.75rem; color: rgb(27 21 48 / 0.75); font-size: 0.9375rem; }
+.planHeader .audience { color: var(--color-brand-ink); font-size: 1.0625rem; font-weight: 700; }
+.planBody { flex: 1; border-top: 1px solid var(--color-border-default); padding: 1.5rem; }
+.includes { margin-bottom: 1rem; font-weight: 700; }
+.capabilities { display: grid; gap: 1.25rem; }
+.capabilities > li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); align-items: start; gap: 0.75rem; }
+.capabilities a { color: var(--color-brand-purple); font-weight: 700; }
+.capabilities p { margin-top: 0.25rem; color: rgb(27 21 48 / 0.75); font-size: 0.875rem; }
+.insideLabel { margin-top: 1rem !important; color: var(--color-brand-rust) !important; font-size: 0.6875rem !important; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.insideList { display: grid; gap: 0.5rem; margin-top: 0.5rem; padding-left: 1.2rem; list-style: disc; color: rgb(27 21 48 / 0.8); font-size: 0.875rem; }
+.planFooter { border-top: 1px solid var(--color-border-default); padding: 1.5rem; }
+.foundation { margin-top: 1.5rem; border-radius: 0.75rem; background: var(--color-brand-purple-dark); padding: 1.25rem; color: white; text-align: center; }
+.foundation p { display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: #f2c14e; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; }
+.foundation p svg { width: 1rem; }
+.foundation ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1rem; margin-top: 0.75rem; font-size: 0.75rem; }
+.fit { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.fit p { display: flex; align-items: flex-start; gap: 0.75rem; border: 1px solid var(--color-border-default); border-radius: 0.5rem; background: white; padding: 1rem; color: rgb(27 21 48 / 0.8); }
+.fit svg { width: 1.25rem; flex: none; color: var(--color-brand-purple); }
+.fit b { color: var(--color-brand-ink); }
+.includedTitle, .comparisonTitle { margin-top: 2.5rem; color: var(--color-brand-purple); font-size: 1.25rem; }
+.included { display: grid; gap: 2rem; margin-top: 1.25rem; }
+.included > ul { display: grid; align-content: start; gap: 1rem; }
+.included > ul li { padding-left: 1.5rem; }
+.included > ul b { color: var(--color-brand-ink); }
+.managedTitle { color: var(--color-brand-purple); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.trustList { display: grid; gap: 0.625rem; margin-top: 0.75rem; }
+.trustList li { display: flex; align-items: center; gap: 0.75rem; border-radius: 0.5rem; background: white; padding: 0.75rem; font-size: 0.875rem; }
+.trustList svg { width: 1.1rem; flex: none; color: var(--color-brand-purple); }
+.servicesNote { display: grid; gap: 0.75rem; margin-top: 1.5rem; border-left: 3px solid var(--color-brand-rust); padding: 0.25rem 0 0.25rem 1rem; color: rgb(27 21 48 / 0.75); font-size: 0.875rem; }
+.comparisonTitle { margin-bottom: 1rem; }
+.tableWrap { overflow-x: auto; border: 1px solid var(--color-border-default); border-radius: 0.5rem; background: white; }
+.matrix { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.matrix th, .matrix td { border-top: 1px solid var(--color-border-default); padding: 0.875rem 1rem; text-align: left; }
+.matrix thead th { border-top: 0; background: var(--color-surface-tint); color: var(--color-brand-purple); font-size: 0.75rem; text-transform: uppercase; }
+.matrix thead th:not(:first-child), .matrix td { text-align: center; }
+.matrix tbody tr.group th { background: #f8f7fa; color: var(--color-brand-purple); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.matrix tbody th[scope="row"] { font-weight: 600; }
+.matrix tbody th a { color: var(--color-brand-ink); }
+.matrix td svg { width: 1rem; color: var(--color-brand-purple); vertical-align: middle; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+.outcomes { padding-block: 4rem; }
+.outcome { display: flex; flex-direction: column; gap: 0.75rem; border: 1px solid var(--color-border-default); border-radius: 0.5rem; background: white; padding: 1.5rem; }
+.outcome h3 { color: var(--color-brand-purple); font-size: 1.25rem; }
+.outcome > p { color: rgb(27 21 48 / 0.75); }
+.closing h2 { color: white; }
+.closing :global(.eyebrow) { color: #f2c14e; }
+.closing p { max-width: 45rem; }
+@media (min-width: 48rem) {
+  .plans { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
+  .fit, .included { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .servicesNote { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+}
+@media (max-width: 40rem) {
+  .matrix, .matrix tbody, .matrix tr, .matrix th, .matrix td { display: block; width: 100%; }
+  .matrix thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+  .matrix tbody tr { border-top: 1px solid var(--color-border-default); padding: 0.5rem 1rem; }
+  .matrix tbody tr.group { padding: 0; }
+  .matrix th, .matrix td { border: 0; padding: 0.5rem 0; text-align: left !important; }
+  .matrix td::before { display: inline-block; min-width: 5rem; content: attr(data-label); color: rgb(27 21 48 / 0.6); font-size: 0.6875rem; font-weight: 700; text-transform: uppercase; }
+}

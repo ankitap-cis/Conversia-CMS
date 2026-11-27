@@ -1,4 +1,5 @@
 import Link from "next/link";
+import styles from "./PrecallPlan.module.css";
 import {
   Activity,
   Building2,
@@ -232,7 +233,7 @@ const categories = ["Prepare", "Practice", "Perform"];
 
 const worksWith = [
   {
-    href: "/platform/field-intelligence",
+    href: "/prepare/field-intelligence",
     relation: "Research the account first",
     icon: Radar,
     name: "Field Intelligence",
@@ -240,7 +241,7 @@ const worksWith = [
       "Finds public account and HCP insights for planning and outreach.",
   },
   {
-    href: "/platform/role-play-coaching",
+    href: "/practice/role-play-coaching",
     relation: "Rehearse the conversation",
     icon: MessagesSquare,
     name: "Role Play & Coaching",
@@ -293,7 +294,7 @@ function WarmCard({ icon: Icon, title, description }) {
 
 export default function PreCallPlanPage() {
   return (
-    <main className="page" id="pre-call-plan">
+    <main  id="pre-call-plan">
       {/* Hero */}
       <section className="hero cap-hero" aria-labelledby="pcp-title">
         <div className="container">
@@ -504,8 +505,8 @@ export default function PreCallPlanPage() {
       {/* What you get */}
       <section className="surface-subtle" id="pcp-output">
         <div className="container">
-          <div className="brief">
-            <div className="brief-head">
+          <div className={styles.brief}>
+            <div className={styles.briefHead}>
               <SectionHeader
                 className="mb-0"
                 eyebrow="Built around the meeting ahead"
@@ -515,10 +516,10 @@ export default function PreCallPlanPage() {
               />
             </div>
 
-            <ol className="brief-list">
+            <ol className={styles.briefList}>
               {briefItems.map(({ title, description }, index) => (
                 <li key={title}>
-                  <span className="bnum" aria-hidden="true">
+                  <span className={styles.briefNumber} aria-hidden="true">
                     {index + 1}
                   </span>
                   <div>
@@ -581,6 +582,9 @@ export default function PreCallPlanPage() {
               Account Executive, Seno Medical
             </figcaption>
           </figure>
+          <p className={styles.proposedQuoteNote}>
+            Proposed: switch to Q17 once its speaker is confirmed
+          </p>
         </div>
       </section>
 

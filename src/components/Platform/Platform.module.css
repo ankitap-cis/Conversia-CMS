@@ -1,0 +1,515 @@
+.scope :global(#pl-top .d1) {
+  gap: 0.55rem;
+}
+
+/* The overview uses a tighter editorial measure than the general site pages. */
+.scope :global(.page-container) {
+  max-width: 60rem;
+}
+
+.scope :global(.page-container-wide) {
+  max-width: 67rem;
+}
+
+.scope :global(#pl-top h1) {
+  max-width: 12ch;
+  font-size: clamp(2.5rem, 3vw, 3rem);
+  line-height: 1.08;
+}
+
+.scope :global(.sh h2) {
+  font-size: clamp(2rem, 2.3vw, 2.35rem);
+  line-height: 1.12;
+}
+
+.scope :global(#pl-top .d1-row) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.scope :global(#pl-top .d1-card),
+.scope :global(#pl-top .d1-en) {
+  padding: 0.75rem;
+  border-color: #d8cfe4;
+  border-radius: 0.5rem;
+}
+
+.scope :global(#pl-top .d1-cat) {
+  margin-bottom: 0.45rem;
+  color: #51258a;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.scope :global(#pl-top .d1-card ul) {
+  display: grid;
+  gap: 0.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.scope :global(#pl-top .d1-card li) {
+  position: relative;
+  padding: 0.15rem 0 0.15rem 0.65rem;
+  color: #403853;
+  font-size: 0.7rem;
+  line-height: 1.35;
+}
+
+.scope :global(#pl-top .d1-card li::before) {
+  position: absolute;
+  top: 0.55rem;
+  left: 0;
+  width: 0.22rem;
+  height: 0.22rem;
+  border-radius: 50%;
+  background: #8d5dc3;
+  content: "";
+}
+
+.scope :global(#pl-top .d1-card li.d1-x) {
+  color: #777083;
+}
+
+.scope :global(#pl-top .d1-en) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.scope :global(#pl-top .d1-en .d1-cat),
+.scope :global(#pl-top .d1-en-t) {
+  margin: 0;
+}
+
+.scope :global(#pl-top .d1-en-t) {
+  color: #403853;
+  font-size: 0.72rem;
+}
+
+.scope :global(#pl-top .d1-tag) {
+  margin: 0;
+  white-space: nowrap;
+  font-size: 0.62rem;
+}
+
+.scope :global(#pl-top .d1-tag svg) {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+.scope :global(#pl-top .d1-up) {
+  min-height: 1.25rem;
+  align-items: flex-end;
+}
+
+.scope :global(#pl-top .d1-up span) {
+  width: 0;
+  height: 0;
+  border-right: 0.42rem solid transparent;
+  border-bottom: 0.5rem solid #f2c14e;
+  border-left: 0.42rem solid transparent;
+  background: transparent;
+}
+
+.scope :global(#pl-top .d1-base) {
+  margin-top: 0;
+  padding: 1rem 1.25rem;
+  border-radius: 0.55rem;
+  background: #32135c;
+}
+
+.scope :global(#pl-top .d1-base .f-label) {
+  justify-content: center;
+  margin-bottom: 0.65rem;
+  color: #f2c14e;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.scope :global(#pl-top .d1-base .f-label svg) {
+  width: 1rem;
+  height: 1rem;
+}
+
+.scope :global(#pl-top .d1-base ul) {
+  justify-content: center;
+  gap: 0.15rem;
+}
+
+.scope :global(#pl-top .d1-base li) {
+  padding: 0.1rem 0.35rem;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 0.65rem;
+}
+
+.scope :global(#pl-top .d1-base li + li::before) {
+  margin-right: 0.45rem;
+  color: #f2c14e;
+  content: "·";
+}
+
+.scope :global(#pl-capabilities .lm) {
+  grid-template-columns: 2fr repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.scope :global(#pl-capabilities .lm-g) {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 1rem;
+  border-color: #d8cfe4;
+  border-radius: 0.5rem;
+}
+
+.scope :global(#pl-capabilities .lm-pill) {
+  width: fit-content;
+  padding: 0.22rem 0.75rem;
+  background: #f2edf8;
+  color: #51258a;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.scope :global(#pl-capabilities .lm-d) {
+  min-height: 2.5rem;
+  margin-top: 0.65rem;
+  color: #51258a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.scope :global(#pl-capabilities .lm-items) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 0.55rem;
+  margin-top: 0.7rem;
+}
+
+.scope :global(#pl-capabilities .lm-prep .lm-items) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.scope :global(#pl-capabilities .lm-i) {
+  position: relative;
+  min-width: 0;
+  padding: 0.7rem;
+  border-color: #d8cfe4;
+  border-radius: 0.45rem;
+  color: #241a37;
+  text-decoration: none;
+}
+
+.scope :global(#pl-capabilities .lm-i h3) {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.25rem;
+  margin-top: 0.6rem;
+  color: #51258a;
+  font-size: 0.78rem;
+  line-height: 1.3;
+}
+
+.scope :global(#pl-capabilities .lm-i h3::after) {
+  margin-left: auto;
+  color: #b64621;
+  content: "→";
+}
+
+.scope :global(#pl-capabilities .lm-i p) {
+  margin-top: 0.25rem;
+  color: #403853;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.scope :global(#pl-capabilities .lm-i > span) {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.45rem;
+}
+
+.scope :global(#pl-capabilities .lm-i > span svg) {
+  width: 1rem;
+  height: 1rem;
+}
+
+.scope :global(#pl-capabilities .lm-en .aud-tag) {
+  align-self: flex-start;
+  margin-top: 0.15rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.scope :global(#pl-capabilities .foundation) {
+  position: relative;
+  margin-top: 1.2rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  background: #32135c;
+  text-align: center;
+}
+
+.scope :global(#pl-capabilities .foundation)::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  border-radius: 0.5rem 0.5rem 0 0;
+  background: linear-gradient(90deg, #652d91, #982d87, #b64621);
+  content: "";
+}
+
+.scope :global(#pl-capabilities .foundation .f-label) {
+  justify-content: center;
+  margin-bottom: 0.65rem;
+  color: #f2c14e;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.scope :global(#pl-capabilities .foundation ul) {
+  justify-content: center;
+  gap: 0.15rem;
+}
+
+.scope :global(#pl-capabilities .foundation li) {
+  padding: 0.1rem 0.35rem;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 0.7rem;
+}
+
+.scope :global(#pl-capabilities .foundation li + li::before) {
+  margin-right: 0.5rem;
+  color: #f2c14e;
+  content: "·";
+}
+
+.scope :global(#pl-capabilities .f-link) {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.scope :global(.devices) {
+  position: relative;
+  width: 100%;
+  min-height: 25rem;
+  margin: 0;
+}
+
+.scope :global(.dv-laptop) {
+  position: absolute;
+  top: 1rem;
+  left: 0;
+  width: 90%;
+}
+
+.scope :global(.dv-screen) {
+  aspect-ratio: 1.42 / 1;
+  overflow: hidden;
+  border: 0.55rem solid #211832;
+  border-bottom-width: 0.7rem;
+  border-radius: 0.85rem 0.85rem 0.35rem 0.35rem;
+  background: #fff;
+  box-shadow: 0 0.75rem 1.5rem rgb(27 21 48 / 12%);
+}
+
+.scope :global(.dv-shot) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scope :global(.dv-base) {
+  width: 108%;
+  height: 0.65rem;
+  margin-left: -4%;
+  border-radius: 0 0 1.1rem 1.1rem;
+  background: linear-gradient(#c7c2ce, #736d7c 65%, #aaa5b1);
+  box-shadow: 0 0.6rem 0.8rem rgb(27 21 48 / 10%);
+}
+
+.scope :global(.dv-phone) {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 2rem;
+  width: 8.8rem;
+  aspect-ratio: 600 / 888;
+  overflow: hidden;
+  border: 0.5rem solid #211832;
+  border-radius: 1.45rem;
+  background: #fff;
+  box-shadow: 0 0.75rem 1.5rem rgb(27 21 48 / 16%);
+}
+
+.scope :global(.dv-src) {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  width: 62%;
+}
+
+.scope :global(.why-trust) {
+  margin-top: 2rem;
+}
+
+.scope :global(.why-trust > .strip-l) {
+  margin-bottom: 0.75rem;
+  color: #403853;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.scope :global(.why-trust .trust-band) {
+  position: relative;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 0;
+}
+
+.scope :global(.why-trust .trust-band)::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, #652d91, #982d87, #b64621);
+  content: "";
+}
+
+.scope :global(.why-trust .trust-band li) {
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.45rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.scope :global(.pillars) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.scope :global(#pl-outcomes .pillar) {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+  padding: 1.5rem 0 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.scope :global(#pl-outcomes .pillar)::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, #652d91, #b5441f);
+  content: "";
+}
+
+.scope :global(#pl-outcomes .pillar > span) {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-top: 0.2rem;
+}
+
+.scope :global(#pl-outcomes .pillar h3) {
+  margin: 0;
+  color: #51258a;
+  font-size: 1.2rem;
+}
+
+.scope :global(#pl-outcomes .pillar .def) {
+  color: #403853;
+  font-size: 0.9rem;
+}
+
+.scope :global(#pl-outcomes .pillar .checks) {
+  gap: 0.65rem;
+}
+
+.scope :global(#pl-outcomes .pillar .checks li) {
+  font-size: 0.86rem;
+}
+
+@media (max-width: 64rem) {
+  .scope :global(#pl-capabilities .lm) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .scope :global(#pl-capabilities .lm-prep) {
+    grid-row: span 2;
+  }
+
+  .scope :global(.why-trust .trust-band) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 48rem) {
+  .scope :global(#pl-top .d1-row) {
+    grid-template-columns: 1fr;
+  }
+
+  .scope :global(#pl-top .d1-en) {
+    grid-template-columns: 1fr;
+  }
+
+  .scope :global(#pl-top .d1-tag) {
+    width: fit-content;
+    white-space: normal;
+  }
+
+  .scope :global(#pl-capabilities .lm) {
+    grid-template-columns: 1fr;
+  }
+
+  .scope :global(#pl-capabilities .lm-prep) {
+    grid-row: auto;
+  }
+
+  .scope :global(.devices) {
+    min-height: 20rem;
+  }
+
+  .scope :global(.pillars) {
+    grid-template-columns: 1fr;
+  }
+
+  .scope :global(.why-trust .trust-band) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

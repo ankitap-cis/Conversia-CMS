@@ -1,0 +1,80 @@
+.brief {
+  display: grid;
+  align-items: start;
+  gap: 2.5rem;
+}
+
+.briefHead {
+  max-width: 34rem;
+}
+
+.briefHead :global(.sh) {
+  margin-bottom: 0;
+}
+
+.briefList {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.briefList li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  border-top: 1px solid var(--color-border-default);
+  padding: 1rem 0;
+}
+
+.briefList li:last-child {
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.briefList h3 {
+  color: var(--color-brand-purple);
+  font-size: 1rem;
+}
+
+.briefList p {
+  margin-top: 0.2rem;
+  color: rgb(27 21 48 / 0.8);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.briefNumber {
+  display: grid;
+  width: 1.75rem;
+  height: 1.75rem;
+  place-items: center;
+  border: 1px solid var(--color-brand-purple);
+  border-radius: 9999px;
+  color: var(--color-brand-purple);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.proposedQuoteNote {
+  width: fit-content;
+  max-width: 100%;
+  margin: 2rem auto 0;
+  border: 1px dashed #c98a12;
+  border-radius: 9999px;
+  padding: 0.2rem 0.7rem;
+  color: #8a5d00;
+  font-size: 0.625rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+@media (min-width: 64rem) {
+  .brief {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 3rem;
+  }
+}

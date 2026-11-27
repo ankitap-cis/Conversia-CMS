@@ -1,0 +1,72 @@
+.scope :global(.email-h) {
+  display: grid;
+  gap: 0.35rem;
+  margin: -0.2rem 0 0.85rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid #e8e2ef;
+  color: #6f687b;
+  font-size: 0.72rem;
+}
+
+.scope :global(.email-h strong) {
+  color: #241a37;
+  font-size: 0.85rem;
+}
+
+.scope :global(.browser .mock > p) {
+  margin: 0 0 0.7rem;
+  color: #312943;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.scope :global(.review) {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-top: 0.4rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #f0d6c9;
+  border-radius: 0.5rem;
+  background: #fff7f3;
+  color: #79391f;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.scope :global(.review svg) {
+  width: 0.95rem;
+  height: 0.95rem;
+  flex: 0 0 auto;
+  color: #b64621;
+}
+
+.scope :global(.q-ph) {
+  max-width: 27rem;
+  margin: 0.75rem auto 0;
+  padding: 0.5rem 0.7rem;
+  border: 1px dashed #d39a20;
+  border-radius: 999px;
+  color: #8a5d00;
+  font-size: 0.65rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.scope :global(.ph) {
+  display: inline-block;
+  padding: 0.3rem 0.55rem;
+  border: 1px dashed #d39a20;
+  border-radius: 999px;
+  color: #8a5d00;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 48rem) {
+  .scope :global(.q-ph) {
+    border-radius: 0.5rem;
+  }
+}
