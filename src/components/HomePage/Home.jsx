@@ -8,15 +8,13 @@ import Container from "@/components/ui/Container";
 import IconBadge from "@/components/ui/IconBadge";
 import SectionHeading from "@/components/ui/SectionHeading";
 import styles from "./Home.module.css";
+import { homePageQuery } from "../../../sanity/queries/homePage";
+import { sanityClient } from "../../../sanity/client";
+import HeroSection from "./HeroSection";
+import WorkFlowSection from "./WorkFlowSection";
+import PrioritiesSection from "./PrioritiesSection";
+import HowItWorksSection from "./HowItWorks";
 
-const priorities = [
-  ["repeat", "Scale Proven Practices", "Make effective execution repeatable across teams, managers, regions, and partners.", "/solutions/scale-proven-practices"],
-  ["trending-up", "Ramp New Hires Faster", "Move people from training completed to confident, demonstrated readiness.", "/solutions/ramp-new-hires-faster"],
-  ["flag", "Maximize Launch Impact", "Turn launch strategy, evidence, and messaging into confident field execution.", "/solutions/maximize-launch-impact"],
-  ["target", "Sharpen Customer Conversations", "Improve preparation, relevance, confidence, and follow-through.", "/solutions/sharpen-customer-conversations"],
-  ["clock", "Free Up Selling Time", "Reduce repetitive work around research, preparation, information access, and follow-up.", "/solutions/free-up-selling-time"],
-  ["expand", "Expand Commercial Capacity", "Help marketing, training, and enablement teams create more high-quality content without adding headcount.", "/solutions/expand-commercial-capacity"],
-];
 
 const proof = [
   ["Win More", "I am making progress in my deals and getting meetings because I am better prepared.", "Thomas Daniels", "Account Executive, Seno Medical"],
@@ -31,62 +29,26 @@ const fieldProof = [
 ];
 
 const tabs = [
-  { id: "prepare", label: "Prepare", title: "Know what matters before the interaction.", items: [
-    ["clipboard-list", "Pre-Call Plan", "Turn customer and opportunity context into a focused plan for the next interaction.", "/prepare/pre-call-plan", "Meeting objective", "Identify what’s blocking the decision.", "Key insight", "Clinical stakeholders are supportive, but purchasing needs stronger economic justification."],
-    ["graduation-cap", "Conversational Learning", "Build and reinforce critical product, clinical, messaging, and commercial knowledge.", "/prepare/conversational-learning", "The moment", "The team needs to understand and use a newly released clinical paper.", "AI Coach", "The study population matters when explaining results."],
-    ["radar", "Field Intelligence", "Surface relevant account, stakeholder, and market signals.", "/prepare/field-intelligence", "What we found", "The imaging director spoke publicly about reducing diagnostic delays.", "Recommended approach", "Lead with workflow challenges before product capabilities."],
-    ["file-search", "Analyst", "Turn complex clinical, economic, product, and customer information into practical insight.", "/prepare/analyst", "Key insight", "The largest projected benefit comes from added patient capacity.", "Customer-ready narrative", "The model suggests an opportunity to serve more patients with existing resources."],
-  ]},
+  {
+    id: "prepare", label: "Prepare", title: "Know what matters before the interaction.", items: [
+      ["clipboard-list", "Pre-Call Plan", "Turn customer and opportunity context into a focused plan for the next interaction.", "/prepare/pre-call-plan", "Meeting objective", "Identify what’s blocking the decision.", "Key insight", "Clinical stakeholders are supportive, but purchasing needs stronger economic justification."],
+      ["graduation-cap", "Conversational Learning", "Build and reinforce critical product, clinical, messaging, and commercial knowledge.", "/prepare/conversational-learning", "The moment", "The team needs to understand and use a newly released clinical paper.", "AI Coach", "The study population matters when explaining results."],
+      ["radar", "Field Intelligence", "Surface relevant account, stakeholder, and market signals.", "/prepare/field-intelligence", "What we found", "The imaging director spoke publicly about reducing diagnostic delays.", "Recommended approach", "Lead with workflow challenges before product capabilities."],
+      ["file-search", "Analyst", "Turn complex clinical, economic, product, and customer information into practical insight.", "/prepare/analyst", "Key insight", "The largest projected benefit comes from added patient capacity.", "Customer-ready narrative", "The model suggests an opportunity to serve more patients with existing resources."],
+    ]
+  },
   { id: "practice", label: "Practice", title: "Build confidence before it counts.", items: [["messages-square", "Role Play & Coaching", "Rehearse realistic customer situations and receive immediate feedback against company-defined standards.", "/practice/role-play-coaching", "The moment", "I’m meeting a physician who doubts our clinical evidence.", "Try this", "Acknowledge the concern, clarify population differences, and reference approved evidence."]] },
-  { id: "perform", label: "Perform", title: "Put company intelligence to work.", items: [
-    ["message-circle", "Private Chat & Prompt Library", "Access company-grounded answers and repeat proven commercial workflows.", "/perform/private-chat-prompt-library", "The moment", "My clinical champion is enthusiastic, but leadership isn’t moving.", "Potential gap", "Strong clinical support, but no confirmed economic sponsor."],
-    ["mail", "Customer Communications", "Turn customer, opportunity, and company context into relevant outreach and follow-through.", "/perform/customer-communications", "The moment", "My champion has gone quiet after a promising evaluation.", "Next move", "Reconnect around implementation questions and invite the operations lead."],
-  ]},
+  {
+    id: "perform", label: "Perform", title: "Put company intelligence to work.", items: [
+      ["message-circle", "Private Chat & Prompt Library", "Access company-grounded answers and repeat proven commercial workflows.", "/perform/private-chat-prompt-library", "The moment", "My clinical champion is enthusiastic, but leadership isn’t moving.", "Potential gap", "Strong clinical support, but no confirmed economic sponsor."],
+      ["mail", "Customer Communications", "Turn customer, opportunity, and company context into relevant outreach and follow-through.", "/perform/customer-communications", "The moment", "My champion has gone quiet after a promising evaluation.", "Next move", "Reconnect around implementation questions and invite the operations lead."],
+    ]
+  },
   { id: "enable", label: "Enable", title: "Equip the field with approved content.", items: [["pen-line", "Content Creator", "Turn approved company intelligence into presentations, talk tracks, FAQs, training, and other commercial content.", "/enable/content-creator", "The moment", "My reps need a presentation tailored to hospital executives.", "Working draft", "The challenge, the opportunity, and the business case."]] },
 ];
 
-function Hero() {
-  return (
-    <section className="hero">
-      <Container>
-        <div>
-          <p className="eyebrow">AI-powered commercial enablement for MedTech and life sciences</p>
-          <h1>Make your best commercial playbook show up in every interaction.</h1>
-          <ul className={styles.heroList}>
-            <li><span>✓</span><p><strong>Help teams perform better, faster:</strong> Learn products, prepare for meetings, practice conversations, and follow up.</p></li>
-            <li><span>✓</span><p><strong>Powered by your company&apos;s intelligence:</strong> Use approved content, clinical evidence, playbooks, and expert know-how.</p></li>
-          </ul>
-          <div className="actions mt-8"><Link className="btn lg" href="/contact?intent=demo&source=home&section=hero">Request a Demo</Link><Link className="arrow" href="#how-it-works">See How Conversia Works</Link></div>
-        </div>
-        <div className={styles.heroVisual}>
-          <div className={styles.floating} role="img" aria-label="A sales representative reviews a Conversia Pre-Call Plan before a hospital meeting.">
-            <Image src="/hero-rep.jpg" alt="" fill priority sizes="(max-width: 1024px) 100vw, 620px" />
-            <div className={styles.preCallCard} aria-hidden="true">
-              <b>Pre-Call Plan</b>
-              <dl><div><dt>Top message</dt><dd>Show how the workflow fits the imaging team&apos;s day.</dd></div><div><dt>Discovery questions</dt><dd>What would change for technologists in week one?</dd></div><div><dt>Next step</dt><dd>Agree on an evaluation plan with the department chair.</dd></div></dl>
-              <p><Icon name="layers" />Grounded in <span>Approved messaging · Clinical evidence summary · Your playbook</span></p>
-            </div>
-          </div>
-        </div>
-      </Container>
-      <Container><div className={styles.industries}><span>Built for</span><b>Medical Devices</b><b>Pharmaceuticals &amp; Biotechnology</b><b>Digital Health</b><b>Life Science Technologies &amp; Instruments</b></div></Container>
-    </section>
-  );
-}
-
-function Workflow() {
-  return <section className="surface-subtle"><Container wide><SectionHeading centered title="One intelligence foundation. Practical workflows across commercial work." description="Conversia's capabilities are not disconnected AI tools. They apply the same company-specific intelligence across different moments of work." /><Image className={styles.diagram} src="/d7.png" alt="Conversia workflow and company intelligence diagram" width={1500} height={850} sizes="(max-width: 768px) 720px, 1200px" /><p className={styles.swipe}>Swipe to see the full diagram. The built site uses the vertical mobile layout.</p><p className={styles.foundationLabel}><Icon name="layers" />Powered by your company intelligence</p></Container></section>;
-}
-
-function Priorities() {
-  return <section><Container><SectionHeading centered title="Start with the business priority." description="Commercial leaders are not looking for another AI initiative. You are launching products, ramping teams, improving customer engagement, and trying to expand capacity." /><p className="pull text-center mx-auto">Conversia strengthens the execution behind those priorities.</p><div className="grid-3 mt-10">{priorities.map(([icon,title,description,href]) => <Link className={styles.priorityCard} href={href} key={title}><IconBadge tone="rust"><Icon name={icon} /></IconBadge><h3>{title}</h3><p>{description}</p></Link>)}</div><div className="flex justify-center mt-10"><Link className="btn" href="/contact?intent=opportunity&source=home&section=priorities">Explore AI Opportunities</Link></div></Container></section>;
-}
-
-function HowItWorks() {
-  return <section id="how-it-works" className="surface-subtle"><Container><SectionHeading centered eyebrow="How it works" title="Turn your best commercial expertise into repeatable execution." description="Your strongest commercial practices are scattered across people, content, and customer experience. Conversia brings that expertise together, turns it into company-specific intelligence, and puts it to work so teams can prepare, practice, and perform more effectively." /><Image className={styles.diagram} src="/d2.png" alt="Capture, codify, activate and improve company intelligence" width={1500} height={900} sizes="(max-width: 768px) 720px, 1200px" /><p className={styles.swipe}>Swipe to see the full diagram. The built site uses the vertical mobile layout.</p></Container><Container><div className="grid-3 mt-12"><div className="info"><h3>Capture and codify</h3><p>Bring together approved content, customer insights, and expert know-how. Turn them into company-specific playbooks, workflows, standards, and AI guardrails.</p></div><div className="info"><h3>Activate</h3><p>Put that intelligence to work through practical AI workflows that help teams prepare, practice, and perform more consistently.</p></div><div className="info"><h3>Enable, observe, improve</h3><p>Drive adoption, identify recurring questions and execution gaps, and continuously refine the intelligence and workflows to improve performance.</p></div></div><figure className="q-bracket mt-8"><blockquote>“The goal is to set this up so my team can replicate what I do.”</blockquote><figcaption><b>Alex Hamlow</b>Chief Revenue Officer, Seno Medical</figcaption></figure><div className="text-center mt-6"><Link className="arrow" href="/platform/company-intelligence-system">Explore the Company Intelligence System</Link></div></Container></section>;
-}
-
 function PlatformSection() {
+
   const [active, setActive] = useState("prepare");
   const [selected, setSelected] = useState(0);
   const panel = tabs.find((item) => item.id === active) ?? tabs[0];
@@ -192,7 +154,7 @@ function PlatformSection() {
 }
 
 function CustomerProof() {
-  return <section className="surface-tint"><Container><SectionHeading eyebrow="Customer story" title="How Seno Medical is turning leadership expertise into repeatable field action." description="Seno already had the clinical evidence, commercial strategy, and leadership expertise. Conversia is helping turn that expertise into repeatable preparation, practice, coaching, communication, and decision-making workflows that can reach every seller and every opportunity." /><p className="pull">The shift is from “We have a strong playbook” to “The playbook shows up in the work.”</p><div className="grid-3 mt-10">{proof.map(([theme,quote,name,title]) => <figure className={styles.quoteCard} key={name}><span>{theme}</span><blockquote>“{quote}”</blockquote><figcaption><b>{name}</b>{title}</figcaption></figure>)}</div><div className="text-center mt-8"><Link className="arrow" href="/customers/seno-medical">Read the Seno Medical story</Link></div><div className={styles.moreProof}><h3>What field teams say about everyday use</h3><div className="grid-3">{fieldProof.map(([theme,quote,name,title]) => <figure className={styles.quoteCard} key={theme}><span>{theme}</span><blockquote>“{quote}”</blockquote><figcaption><b>{name}</b>{title}</figcaption></figure>)}</div></div></Container></section>;
+  return <section className="surface-tint"><Container><SectionHeading eyebrow="Customer story" title="How Seno Medical is turning leadership expertise into repeatable field action." description="Seno already had the clinical evidence, commercial strategy, and leadership expertise. Conversia is helping turn that expertise into repeatable preparation, practice, coaching, communication, and decision-making workflows that can reach every seller and every opportunity." /><p className="pull">The shift is from “We have a strong playbook” to “The playbook shows up in the work.”</p><div className="grid-3 mt-10">{proof.map(([theme, quote, name, title]) => <figure className={styles.quoteCard} key={name}><span>{theme}</span><blockquote>“{quote}”</blockquote><figcaption><b>{name}</b>{title}</figcaption></figure>)}</div><div className="text-center mt-8"><Link className="arrow" href="/customers/seno-medical">Read the Seno Medical story</Link></div><div className={styles.moreProof}><h3>What field teams say about everyday use</h3><div className="grid-3">{fieldProof.map(([theme, quote, name, title]) => <figure className={styles.quoteCard} key={theme}><span>{theme}</span><blockquote>“{quote}”</blockquote><figcaption><b>{name}</b>{title}</figcaption></figure>)}</div></div></Container></section>;
 }
 
 function Why() {
@@ -276,8 +238,57 @@ function Services() {
       </Container>
     </section>
   );
+
 }
 
-export default function Home() {
-  return <main className={styles.scope}><Hero /><Workflow /><Priorities /><HowItWorks /><PlatformSection /><CustomerProof /><Why /><Services /><section className="surface-brand cta"><Container><h2>Make sure the playbook shows up in the work.</h2><p>See how Conversia turns your strategy, knowledge, and expert know-how into everyday commercial execution.</p><Link className="btn lg" href="/contact?intent=demo&source=home&section=closing">Request a Demo</Link></Container></section></main>;
+const sectionComponents = {
+  heroSection: HeroSection,
+  workflowSection: WorkFlowSection,
+  prioritiesSection: PrioritiesSection,
+  howItWorksSection: HowItWorksSection,
+}
+
+// export default function Home({ data: homeData }) {
+
+//   return (
+//     <main className={styles.scope}>
+//       <HeroSection data={homeData} />
+//       <WorkFlowSection />
+//       <Priorities />
+//       <HowItWorks />
+//       <PlatformSection />
+//       <CustomerProof />
+//       <Why />
+//       <Services />
+//       <section className="surface-brand cta">
+//         <Container>
+//           <h2>Make sure the playbook shows up in the work.</h2>
+//           <p>See how Conversia turns your strategy, knowledge, and expert know-how into everyday commercial execution.</p>
+//           <Link className="btn lg" href="/contact?intent=demo&source=home&section=closing">Request a Demo</Link>
+//         </Container>
+//       </section>
+//     </main>
+//   )
+// }
+
+export default function Home({ data }) {
+  console.log("🚀 ~ Home ~ data:", data)
+  if (!data?.sections?.length) return null
+
+  return (
+    <>
+      {data?.sections?.map((section) => {
+        const Component = sectionComponents[section._type]
+        console.log("🚀 ~ Home ~ Component:", Component)
+
+        if (!Component) {
+          console.warn(`No component for section type: ${section._type}`)
+          return null
+        }
+
+        // Every section receives the same prop, so components stay consistent
+        return <Component key={section._key} data={section} />
+      })}
+    </>
+  )
 }
