@@ -1,10 +1,18 @@
 import { defineType, defineField } from 'sanity';
+import { RocketIcon } from '@sanity/icons/Rocket'
 
 export const heroSection = defineType({
   name: 'heroSection',
   title: 'Hero Section',
   type: 'object',
+  icon: RocketIcon,
   fields: [
+    defineField({
+      name: 'eyebrow',
+      title: 'Eyebrow',
+      type: 'string',
+      description: 'Small label above the heading.',
+    }),
     defineField({
       name: 'heading',
       title: 'Heading',
@@ -22,6 +30,7 @@ export const heroSection = defineType({
             { name: 'title', title: 'Title', type: 'string' },
             { name: 'description', title: 'Description', type: 'text' },
           ],
+          preview: { select: { title: 'title', subtitle: 'description' } },
         },
       ],
     }),
@@ -53,6 +62,7 @@ export const heroSection = defineType({
       name: 'imageAlt',
       title: 'Image Alt Text',
       type: 'string',
+      description: 'Describe the image (and card) for screen readers.',
     }),
     // Pre-call plan card
     defineField({
@@ -127,4 +137,8 @@ export const heroSection = defineType({
       ],
     }),
   ],
+  preview: {
+    select: { title: 'heading', media: 'heroImage' },
+    prepare: ({ title, media }) => ({ title, subtitle: 'Hero', media }),
+  },
 });

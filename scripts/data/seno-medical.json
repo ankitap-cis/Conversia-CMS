@@ -1,0 +1,435 @@
+{
+ "metaTitle": "Seno Medical Case Study · Conversia AI",
+ "metaDescription": "How Conversia is helping Seno Medical turn leadership expertise into repeatable field action with company intelligence and practical AI workflows.",
+ "eyebrow": "Customer story",
+ "headline": "How Conversia is helping Seno Medical turn leadership expertise into repeatable field action",
+ "intro": "Seno Medical is commercializing an FDA-approved diagnostic breast imaging platform in a complex clinical and economic environment.",
+ "heroButton": {
+  "text": "Request a Demo",
+  "href": "/contact?intent=demo&source=seno-medical&section=hero"
+ },
+ "facts": [
+  {
+   "_key": "k00001",
+   "_type": "fact",
+   "label": "Industry",
+   "value": "Medical devices · Diagnostic breast imaging"
+  },
+  {
+   "_key": "k00002",
+   "_type": "fact",
+   "label": "Teams",
+   "value": "Commercial leadership, sellers, and marketing"
+  },
+  {
+   "_key": "k00003",
+   "_type": "fact",
+   "label": "Capabilities in use",
+   "value": "Pre-Call Plan · Role Play & Coaching · Conversational Learning (Deal Coach) · Private Chat & Prompt Library · Customer Communications · Content Creator"
+  }
+ ],
+ "cta": {
+  "_type": "ctaSection",
+  "title": "See how the playbook can show up in your team’s work.",
+  "description": "See Conversia in action, focused on the workflows that matter most to your commercial team.",
+  "button": {
+   "_type": "link",
+   "text": "Request a Demo",
+   "href": "/contact?intent=demo&source=seno-medical&section=closing"
+  }
+ },
+ "sections": [
+  {
+   "_key": "k00020",
+   "_type": "caseStudyTextSection",
+   "eyebrow": "The project",
+   "title": "Make the company’s best commercial judgment easier to use",
+   "body": [
+    {
+     "_type": "block",
+     "_key": "k00005",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00004",
+       "text": "Its sellers must engage radiologists, surgeons, clinical leaders, operations, finance, procurement, and executives, each with different priorities.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00007",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00006",
+       "text": "Much of the company’s commercial expertise already exists across its leadership team. The challenge is getting that judgment to show up consistently across reps, opportunities, and customer conversations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00009",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00008",
+       "text": "The issue is not simply product knowledge. Experienced sellers may instinctively do the right things, but effective discovery, evidence use, stakeholder engagement, business-case development, and decision planning must become more intentional and repeatable.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00011",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00010",
+       "text": "Why scaling best practice matters",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00013",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00012",
+       "text": "For a growing MedTech company, commercial execution directly affects customer adoption and growth. Yet this is a difficult sale.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00015",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00014",
+       "text": "Customers must become comfortable with clinical evidence, workflow changes, reimbursement, economics, implementation, and multiple internal stakeholders. That makes each customer conversation very consequential. More information does not necessarily create more confidence.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00017",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00016",
+       "text": "The challenge is knowing which evidence matters, to whom, when to use it, and what decision it should help advance. At the same time, leadership cannot participate in every customer meeting.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00019",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00018",
+       "text": "The goal therefore became larger than training: help reps develop the judgment and confidence to perform at a higher level without depending on a senior leader being present.",
+       "marks": []
+      }
+     ]
+    }
+   ],
+   "quotes": [
+    "The goal is to set this up so my team can replicate what I do.",
+    "We’ve had a tendency to overshare and not hone in on what is the most important thing to actually communicate.",
+    "I can’t be available for every meeting."
+   ]
+  },
+  {
+   "_key": "k00034",
+   "_type": "caseStudyTextSection",
+   "eyebrow": "The alternatives",
+   "title": "Rely on experts and general-purpose AI",
+   "body": [
+    {
+     "_type": "block",
+     "_key": "k00022",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00021",
+       "text": "Seno could continue relying on senior leaders to coach opportunities, translate clinical evidence, refine ROI stories, customize messaging, and prepare reps for important meetings. That approach works, but it is difficult to scale.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00024",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00023",
+       "text": "General-purpose AI tools offered speed, but presented three gaps:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00027",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00025",
+       "text": "Limited company context,",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00026",
+       "text": " lacking brand, strategy, approved claims, customer knowledge, and leaders’ unwritten expertise, judgment, and go-to-market rationale.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00030",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00028",
+       "text": "Accuracy and compliance risk,",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00029",
+       "text": " as generic models can sound confident even when incomplete or wrong.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00033",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00031",
+       "text": "Security risk,",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00032",
+       "text": " as personal AI accounts can expose proprietary information outside approved systems.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    }
+   ],
+   "quotes": [
+    "Their output feels too basic and superficial for the depth our work requires.",
+    "You need to not only codify this information, you need to secure it."
+   ]
+  },
+  {
+   "_key": "k00041",
+   "_type": "caseStudyMomentsSection",
+   "eyebrow": "The Conversia approach",
+   "title": "Put company intelligence into the work",
+   "intro": "Conversia captured Seno’s commercial strategy, approved content, clinical evidence, customer insights, and leadership judgment. Where important knowledge was unwritten, it was drawn from leaders and experienced team members. That intelligence was then activated inside the work sellers already need to do.",
+   "moments": [
+    {
+     "_key": "k00035",
+     "_type": "moment",
+     "when": "Before important meetings",
+     "icon": "clipboard-list",
+     "title": "Pre-Call Plan",
+     "text": "Turns account information into a focused one-page plan: what matters, what to ask, what to communicate, and what should happen next.",
+     "quote": "Amazingly helpful. I print it before I go in on my calls."
+    },
+    {
+     "_key": "k00036",
+     "_type": "moment",
+     "when": "Before difficult conversations",
+     "icon": "messages-square",
+     "title": "Role Play & Coaching",
+     "text": "Allows sellers to rehearse against realistic customer personas, objections, and questions and receive immediate coaching. The impact is beginning to extend beyond preparation into confidence and independence.",
+     "quote": "I like using it right before I’m talking to a customer... to make sure I don’t miss anything."
+    },
+    {
+     "_key": "k00037",
+     "_type": "moment",
+     "when": "During active opportunities",
+     "icon": "graduation-cap",
+     "title": "Deal Coach",
+     "text": "A Conversational Learning experience that helps sellers pressure-test opportunities, map stakeholders, uncover blockers, and determine the next best action.",
+     "quote": "The Deal Coach can be really surgical. I mean, real strategic and specific."
+    },
+    {
+     "_key": "k00038",
+     "_type": "moment",
+     "when": "For financial discussions",
+     "icon": "message-circle",
+     "title": "Private Chat & Prompt Library",
+     "text": "Seno has begun turning its ROI methodology into reusable AI-guided workflows. In several active opportunities, customers provided reimbursement inputs, and Conversia used their economics to generate the business case narrative. Alex characterized the approach as “high value.”"
+    },
+    {
+     "_key": "k00039",
+     "_type": "moment",
+     "when": "For communication and prospecting",
+     "icon": "mail",
+     "title": "Customer Communications",
+     "text": "Standardized prompts help reps create company-specific outreach, follow-up, account analysis, and multi-touch campaigns without rebuilding the approach every time.",
+     "quote": "Conversia is great for helping me write emails and gain confidence in what I’m sending. It doesn’t read like typical AI chat slop."
+    },
+    {
+     "_key": "k00040",
+     "_type": "moment",
+     "when": "Content creation (marketing team)",
+     "icon": "pen-line",
+     "title": "Content Creator",
+     "text": "The marketing team transforms complex clinical, financial, and commercial information into clearer presentations, talk tracks, web content, and social media.",
+     "quote": "A presentation like this would take weeks. It’s just incredible."
+    }
+   ]
+  },
+  {
+   "_key": "k00049",
+   "_type": "caseStudyResultsSection",
+   "eyebrow": "Early results",
+   "title": "From useful tools to repeatable commercial habits",
+   "intro": "Conversia is increasingly becoming part of how the team is expected to prepare and perform, rather than simply a collection of optional AI tools.",
+   "featuredQuote": "Conversia has become a regular part of how we work.",
+   "columns": [
+    {
+     "_key": "k00042",
+     "_type": "resultColumn",
+     "title": "Prepare better",
+     "text": "Sellers use Pre-Call Plan and Role Play & Coaching to surface questions, objections, and issues before the customer conversation. They are beginning to connect that preparation directly to better commercial outcomes.",
+     "quoteBoxes": [
+      {
+       "_key": "k00043",
+       "_type": "quoteBox",
+       "quotes": [
+        "I am making progress in my deals and getting meetings because I am better prepared."
+       ]
+      },
+      {
+       "_key": "k00044",
+       "_type": "quoteBox",
+       "quotes": [
+        "Conversia pointed some things out that I probably wouldn’t have done on my own."
+       ]
+      }
+     ]
+    },
+    {
+     "_key": "k00045",
+     "_type": "resultColumn",
+     "title": "Ramp faster",
+     "text": "Role play and coaching give sellers a way to build judgment through repeated practice, without waiting for the next formal training session or manager ride-along.",
+     "quoteBoxes": [
+      {
+       "_key": "k00046",
+       "_type": "quoteBox",
+       "quotes": [
+        "I need them to be at that level faster and better. And I do think this is the way to get there.",
+        "It’s given him more confidence in those conversations... he’s doing much better without me there."
+       ]
+      }
+     ]
+    },
+    {
+     "_key": "k00047",
+     "_type": "resultColumn",
+     "title": "Scale smarter",
+     "text": "The deeper benefit is knowledge transfer. Conversia turns leadership expertise and proven approaches into workflows sellers can access and apply without requiring a senior leader in every interaction. Individual workflows are also scaling: sellers use Conversia-generated messaging across dozens of prospects.",
+     "quoteBoxes": [
+      {
+       "_key": "k00048",
+       "_type": "quoteBox",
+       "quotes": [
+        "I’m trying to get the whole team on that same trajectory. This is helping."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_key": "k00053",
+   "_type": "caseStudyClosingSection",
+   "eyebrow": "The transformation",
+   "statement": "Seno already had the clinical evidence, commercial strategy, and leadership expertise. Conversia is helping turn that expertise into repeatable preparation, practice, coaching, communication, and decision-making workflows that can reach every seller and every opportunity.",
+   "shift": "The shift is from “We have a strong playbook.” to “The playbook shows up in the work.”",
+   "contributorsLabel": "Developed with the contribution of",
+   "contributors": [
+    {
+     "_key": "k00050",
+     "_type": "contributor",
+     "name": "Alex Hamlow",
+     "role": "Chief Revenue Officer"
+    },
+    {
+     "_key": "k00051",
+     "_type": "contributor",
+     "name": "Bobby Mariencheck",
+     "role": "Senior Director, US Channel Partners & Strategic Accounts"
+    },
+    {
+     "_key": "k00052",
+     "_type": "contributor",
+     "name": "Thomas Daniels",
+     "role": "Account Executive"
+    }
+   ],
+   "note": "Seno Medical’s name, logo, and approved quotations are used with permission.",
+   "showPdfLink": true
+  }
+ ]
+}

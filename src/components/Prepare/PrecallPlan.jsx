@@ -249,7 +249,7 @@ const worksWith = [
       "Provides realistic conversation practice with immediate, actionable feedback.",
   },
   {
-    href: "/platform/customer-communications",
+    href: "/perform/customer-communications",
     relation: "Follow up after the meeting",
     icon: Mail,
     name: "Customer Communications",

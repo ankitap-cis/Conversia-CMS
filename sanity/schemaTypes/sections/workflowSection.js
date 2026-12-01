@@ -1,10 +1,12 @@
 // schemaTypes/workflowSection.js
 import { defineType, defineField } from 'sanity'
+import { ActivityIcon } from '@sanity/icons/Activity'
 
 export const workflowSection = defineType({
   name: 'workflowSection',
   title: 'Workflow Section',
   type: 'object',
+  icon: ActivityIcon,
   fields: [
     defineField({
       name: 'title',

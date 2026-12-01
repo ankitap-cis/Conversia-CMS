@@ -1,13 +1,15 @@
 import { defineType, defineField } from "sanity";
+import { UlistIcon } from "@sanity/icons/Ulist"
 
 export const howItWorksSection = defineType({
     name: "howItWorksSection",
     title: "How It Works Section",
     type: "object",
+    icon: UlistIcon,
     fields: [
-        defineField({ name: "title", type: "string" }),
-        defineField({ name: "description", type: "string", validation: (r) => r.required() }),
-        defineField({ name: "explanation", type: "text", rows: 4 }),
+        defineField({ name: "title", title: "Eyebrow", type: "string", description: "Small label above the heading, e.g. \"How it works\"." }),
+        defineField({ name: "description", title: "Heading", type: "string", validation: (r) => r.required() }),
+        defineField({ name: "explanation", title: "Intro paragraph", type: "text", rows: 4 }),
         defineField({
             name: "diagram",
             title: "Diagram image",
@@ -20,7 +22,7 @@ export const howItWorksSection = defineType({
             name: "steps",
             title: "Info columns",
             type: "array",
-            validation: (r) => r.max(4),
+            validation: (r) => r.max(3),
             of: [
                 {
                     type: "object",
@@ -53,7 +55,7 @@ export const howItWorksSection = defineType({
         }),
     ],
     preview: {
-        select: { title: "title", media: "diagram" },
+        select: { title: "description", media: "diagram" },
         prepare: ({ title, media }) => ({ title, subtitle: "How It Works", media }),
     },
 });

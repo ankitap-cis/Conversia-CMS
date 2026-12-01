@@ -44,6 +44,8 @@ const PLATFORM = {
 
 const SOLUTIONS = {
     intro: 'Start with the commercial priority, then put company intelligence to work.',
+    // Solutions has no overview page: the button goes to the homepage priorities section
+    cta: { label: 'Solutions overview', href: '/#priorities' },
     priorities: [
         ['Scale Proven Practices', '/solutions/scale-proven-practices', 'Make what works repeatable'],
         ['Ramp New Hires Faster', '/solutions/ramp-new-hires-faster', 'Reach readiness sooner'],
@@ -195,7 +197,7 @@ function PlatformMenu() {
 
 function SolutionsMenu() {
     return (
-        <MegaLayout intro={<MegaIntro eyebrow="Solutions" text={SOLUTIONS.intro} />}>
+        <MegaLayout intro={<MegaIntro eyebrow="Solutions" text={SOLUTIONS.intro} cta={SOLUTIONS.cta} />}>
             <div className="grid grid-cols-[2fr_1fr] gap-x-10">
                 <div>
                     <MegaTitle>By commercial priority</MegaTitle>
@@ -394,7 +396,7 @@ export default function Header({ ctaHref = '/contact?intent=demo&source=header&s
                         <DrawerSection title="Platform" href="/platform" items={PLATFORM.groups.flatMap((g) => g.items)} />
                         <DrawerSection
                             title="Solutions"
-                            href="/solutions/scale-proven-practices"
+                            href={SOLUTIONS.cta.href}
                             items={[...SOLUTIONS.priorities, ...SOLUTIONS.roles]}
                         />
                         <DrawerSection title="Services" href="#services-page" items={SERVICES.items} />

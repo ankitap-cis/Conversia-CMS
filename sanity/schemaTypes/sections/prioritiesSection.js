@@ -1,9 +1,11 @@
 import { defineType, defineField } from "sanity";
+import { TargetIcon } from "@sanity/icons/Target"
 
 export const prioritiesSection = defineType({
   name: "prioritiesSection",
   title: "Priorities Section",
   type: "object",
+  icon: TargetIcon,
   fields: [
     defineField({ name: "title", title: "Title", type: "string", validation: (r) => r.required() }),
     defineField({ name: "description", title: "Description", type: "text", rows: 3 }),
@@ -18,21 +20,7 @@ export const prioritiesSection = defineType({
           type: "object",
           name: "priorityItem",
           fields: [
-            defineField({
-              name: "icon",
-              type: "string",
-              options: {
-                layout: "dropdown",
-                list: [
-                  { title: "Repeat", value: "repeat" },
-                  { title: "Trending up", value: "trending-up" },
-                  { title: "Flag", value: "flag" },
-                  { title: "Target", value: "target" },
-                  { title: "Clock", value: "clock" },
-                  { title: "Expand", value: "expand" },
-                ],
-              },
-            }),
+            defineField({ name: "icon", title: "Icon", type: "iconName" }),
             defineField({ name: "title", type: "string", validation: (r) => r.required() }),
             defineField({ name: "description", type: "text", rows: 3 }),
             defineField({ name: "href", title: "Link", type: "string" }),

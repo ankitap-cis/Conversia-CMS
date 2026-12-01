@@ -18,7 +18,7 @@ function HeroSection() {
       <p className="hero-lead">Conversia combines your company intelligence with practical AI workflows built for healthcare commercial teams, so people prepare smarter, practice what matters, and perform with greater consistency.</p>
       <div className="actions mt-8">
         <ButtonLink size="large" href="/contact?intent=demo&source=platform&section=hero">Request a Demo</ButtonLink>
-        <a className="arrow" href="/pl-capabilities">Explore the Capabilities</a>
+        <a className="arrow" href="#pl-capabilities">Explore the Capabilities</a>
       </div>
     </div>
     <div className="hero-visual pb-0">
@@ -55,7 +55,7 @@ function CapabilitiesSection() {
     />
     <div className="lm">
       <div className="lm-g lm-prep">
-        <p className="lm-pill">Prepare</p><p className="lm-d">Know what matters before the interaction.</p>
+        <p className="lm-pill">Prepare</p><p className="lm-d"> before the interaction.</p>
         <div className="lm-items">
           <Link className="lm-i" href="/prepare/pre-call-plan"><IconBadge><Icon name="clipboard-list" /></IconBadge><h3>Pre-Call Plan</h3><p>Turn customer and opportunity context into a focused plan for the next interaction.</p></Link>
           <Link className="lm-i" href="/prepare/conversational-learning"><IconBadge><Icon name="graduation-cap" /></IconBadge><h3>Conversational Learning</h3><p>Build and reinforce critical product, clinical, messaging, and commercial knowledge.</p></Link>

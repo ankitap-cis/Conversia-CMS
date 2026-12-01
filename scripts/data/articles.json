@@ -1,0 +1,4487 @@
+{
+ "articles": {
+  "forward-deployed-partner": {
+   "metaTitle": "Unsure Where to Start with AI? Start with a Forward-Deployed Partner · Conversia AI",
+   "metaDescription": "Most healthcare tech commercial teams have tried AI. Few have changed how the work gets done. Why deployment, not intelligence, is now the constraint.",
+   "topic": "AI deployment",
+   "headline": "Commercial Healthcare Tech Leaders: Unsure Where to Start with AI? Start with a Forward-Deployed Partner",
+   "coverImage": {
+    "_type": "figure",
+    "_key": "k00001",
+    "alt": "AI Provides the Engine. Who Builds the Road to Commercial Value? Why healthcare tech leaders may need a forward-deployed partner. An AI engine beside a road under construction leading to a city, with outcomes: field readiness, faster launches, more selling time, better execution, measurable business impact.",
+    "_sourceFile": "img/fdp-cover.jpg"
+   },
+   "body": [
+    {
+     "_type": "block",
+     "_key": "k00003",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00002",
+       "text": "Super Intelligence is available. The missing capability is turning them into better commercial workflows.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00005",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00004",
+       "text": "Every week, I speak with Healthcare Tech commercial leaders who tell me some version of the same thing: “We know AI matters. It has been on our list for a while”.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00007",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00006",
+       "text": "Yet, few have changed how commercial work actually gets done.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00014",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_type": "link",
+       "_key": "k00008",
+       "href": "https://www.mckinsey.com/industries/life-sciences/our-insights/scaling-gen-ai-in-the-life-sciences-industry"
+      },
+      {
+       "_type": "link",
+       "_key": "k00011",
+       "href": "https://www.mckinsey.com/industries/life-sciences/our-insights/scaling-gen-ai-in-the-life-sciences-industry"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00009",
+       "text": "McKinsey surveyed more than 100 pharma and MedTech leaders",
+       "marks": [
+        "k00008"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00010",
+       "text": " responsible for generative AI initiatives. Every respondent had experimented with the technology. Only 32% had started scaling it. Just 5% reported consistent, significant financial value. (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00012",
+       "text": "McKinsey & Company",
+       "marks": [
+        "k00011"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00013",
+       "text": ")",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "figure",
+     "_key": "k00015",
+     "alt": "Bar chart, The GenAI Deployment Gap in Pharma and MedTech: 100% experimented with GenAI, 32% started scaling, 5% generating consistent, significant financial value. Experimentation is nearly universal. Scaled value is not. Source: McKinsey survey of more than 100 pharma and MedTech leaders.",
+     "_sourceFile": "img/fdp-deployment-gap.jpg"
+    },
+    {
+     "_type": "block",
+     "_key": "k00017",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00016",
+       "text": "The main uncertainty is how to get started. Often, I hear:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00019",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00018",
+       "text": "Which commercial problem should be addressed first?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00021",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00020",
+       "text": "Should the company build something, buy a specialized platform, or configure tools it already owns?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00023",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00022",
+       "text": "Who connects the data, defines the guardrails, redesigns the workflow, tests the outputs, trains the team, and measures whether performance improves?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00025",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00024",
+       "text": "These are deployment questions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00027",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00026",
+       "text": "The illusion of progress",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00029",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00028",
+       "text": "AI usage is growing across Healthcare Tech, but much of it remains tactical.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00036",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_type": "link",
+       "_key": "k00030",
+       "href": "https://www.acuitymd.com/company/press-releases/new-research-finds-medical-device-sales-reps-using-ai-are-3x-more-likely-to-meet-or-exceed-quota"
+      },
+      {
+       "_type": "link",
+       "_key": "k00033",
+       "href": "https://www.acuitymd.com/company/press-releases/new-research-finds-medical-device-sales-reps-using-ai-are-3x-more-likely-to-meet-or-exceed-quota"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00031",
+       "text": "AcuityMD’s 2026 survey of 150 medical-device sales representatives",
+       "marks": [
+        "k00030"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00032",
+       "text": " found that 36% used AI regularly or occasionally. Most used it for drafting emails, organizing tasks, and summarizing meetings. (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00034",
+       "text": "AcuityMD",
+       "marks": [
+        "k00033"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00035",
+       "text": ")",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00038",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00037",
+       "text": "Only 19% used it for strategic account research. Just 11% used it to uncover insights they might otherwise have missed.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "figure",
+     "_key": "k00039",
+     "alt": "Bar chart, Most MedTech AI Usage Remains Tactical: 36% use AI regularly or occasionally, 19% for strategic account research, 11% to uncover new insights. Common tactical uses: drafting emails, organizing tasks, summarizing meetings. Higher-value strategic uses: account intelligence, customer insight, opportunity strategy, commercial decision support. Source: AcuityMD 2026 vendor-sponsored survey of 150 medical-device sales representatives; directional.",
+     "_sourceFile": "img/fdp-medtech-usage-tactical.jpg"
+    },
+    {
+     "_type": "block",
+     "_key": "k00041",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00040",
+       "text": "The survey was vendor-sponsored, so its results should be viewed as directional. But the pattern is consistent with broader industry research.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00043",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00042",
+       "text": "These tools are useful. Saving time on email and administrative work has real value.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00045",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00044",
+       "text": "But providing access to AI is not the same as changing commercial performance.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00047",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00046",
+       "text": "A company can deploy hundreds of licenses, launch pilots, and hold many training sessions without materially improving how representatives prepare, how marketers create content, or how managers coach.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00049",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00048",
+       "text": "Seems like progress but the work remains largely unchanged.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00051",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00050",
+       "text": "The constraint is no longer intelligence",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00053",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00052",
+       "text": "For much of the past decade, sophisticated AI required scarce talent, expensive infrastructure, and significant capital.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00055",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00054",
+       "text": "That has changed.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00057",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00056",
+       "text": "Powerful models are widely available. Commercial platforms add new capabilities every month. Employees are already using consumer tools, often outside formal company processes (which is a problem to discuss in future article)",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00059",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00058",
+       "text": "But access to intelligence is not the same as operational capability.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00061",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00060",
+       "text": "AI provides the engine.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00063",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00062",
+       "text": "An engine does not determine the destination, builds the road, establish the rules, or convince people to drive differently.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00065",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00064",
+       "text": "That is the implementation challenge.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "figure",
+     "_key": "k00066",
+     "alt": "The Road from AI Access to Commercial Value, six steps: AI models and tools, commercial context, workflow redesign, governance and integration, employee adoption, measurable business outcomes. Outcomes: faster ramp, more selling time, stronger field readiness, faster content cycles, better commercial execution. Access to intelligence is only the first step.",
+     "_sourceFile": "img/fdp-road-to-commercial-value.jpg"
+    },
+    {
+     "_type": "block",
+     "_key": "k00068",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00067",
+       "text": "Turning AI into dependable commercial value requires an organization to:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00070",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00069",
+       "text": "Select a problem worth solving",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00072",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00071",
+       "text": "Understand how the work actually happens",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00074",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00073",
+       "text": "Provide approved content and relevant context",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00076",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00075",
+       "text": "Define where human judgment remains essential",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00078",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00077",
+       "text": "Connect AI to existing systems",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00080",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00079",
+       "text": "Test accuracy and failure behavior",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00082",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00081",
+       "text": "Build adoption into the workflow",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00084",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00083",
+       "text": "Measure operational and business outcomes",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00086",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00085",
+       "text": "This explains why organizations using similar AI models can achieve dramatically different results.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00093",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_type": "link",
+       "_key": "k00087",
+       "href": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-performance-study.html"
+      },
+      {
+       "_type": "link",
+       "_key": "k00090",
+       "href": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-performance-study.html"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00088",
+       "text": "PwC surveyed 1,217 senior executives",
+       "marks": [
+        "k00087"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00089",
+       "text": " and found that just 20% of companies captured 74% of reported AI economic value. Leading organizations were twice as likely to redesign workflows around AI rather than simply add AI to existing processes. (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00091",
+       "text": "PwC",
+       "marks": [
+        "k00090"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00092",
+       "text": ")",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00095",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00094",
+       "text": "The advantage was not model access.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00097",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00096",
+       "text": "It was implementation discipline.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00099",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00098",
+       "text": "The market is recognizing the deployment gap",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00101",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00100",
+       "text": "A new role is emerging to close this gap: the forward-deployed engineer, often called an FDE.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00103",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00102",
+       "text": "Instead of building a generic product and leaving the customer to implement it, forward-deployed specialists work inside the business. They learn the workflow, configure or build the solution, connect it to the operating environment, and remain involved until it works reliably.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00111",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_type": "link",
+       "_key": "k00105",
+       "href": "https://openai.com/index/openai-launches-the-deployment-company/"
+      },
+      {
+       "_type": "link",
+       "_key": "k00108",
+       "href": "https://openai.com/index/openai-launches-the-deployment-company/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00104",
+       "text": "In May 2026, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00106",
+       "text": "OpenAI launched the OpenAI Deployment Company",
+       "marks": [
+        "k00105"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00107",
+       "text": ", designed to help organizations build and deploy AI systems across important, complex work. Its model includes embedding forward-deployed engineers directly with customers. (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00109",
+       "text": "OpenAI",
+       "marks": [
+        "k00108"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00110",
+       "text": ")",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00119",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_type": "link",
+       "_key": "k00113",
+       "href": "https://aws.amazon.com/blogs/apn/introducing-forward-deployed-engineering-for-partners-winning-the-future-of-enterprise-ai/"
+      },
+      {
+       "_type": "link",
+       "_key": "k00116",
+       "href": "https://aws.amazon.com/blogs/apn/introducing-forward-deployed-engineering-for-partners-winning-the-future-of-enterprise-ai/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00112",
+       "text": "One month later, ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00114",
+       "text": "AWS announced a $1 billion investment in Forward Deployed Engineering",
+       "marks": [
+        "k00113"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00115",
+       "text": ". AWS said the organization would embed thousands of engineers with customers to co-develop production agentic AI systems using real data, processes, and governance. (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00117",
+       "text": "Amazon Web Services, Inc.",
+       "marks": [
+        "k00116"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00118",
+       "text": ")",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00121",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00120",
+       "text": "The signal is important.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00123",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00122",
+       "text": "Two of the world’s leading technology companies are acknowledging that better models alone will not close the enterprise value gap.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00125",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00124",
+       "text": "But healthcare commercial organizations need something broader than a traditional engineer.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00127",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00126",
+       "text": "They need an AI forward-deployed commercial partner.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00129",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00128",
+       "text": "More than an engineer, more than a consultant",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00131",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00130",
+       "text": "A forward-deployed commercial partner works inside the organization to translate an important business problem into a working AI-enabled process, then stays accountable through deployment and adoption.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "figure",
+     "_key": "k00132",
+     "alt": "What a Forward-Deployed Commercial Partner Actually Does: four disciplines around the goal of moving from promising idea to sustained commercial use. Commercial judgment, workflow understanding, technical orchestration, and adoption leadership.",
+     "_sourceFile": "img/fdp-how-fd-partner-works.jpg"
+    },
+    {
+     "_type": "block",
+     "_key": "k00134",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00133",
+       "text": "The role combines four disciplines.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00136",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00135",
+       "text": "1. Commercial judgment",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00138",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00137",
+       "text": "The partner must understand sales playbooks, product launches, field enablement, marketing operations, customer engagement, and commercial economics.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00140",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00139",
+       "text": "The objective is not to find interesting uses for AI. It is to identify where improved execution could affect revenue, productivity, readiness, or customer adoption.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00142",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00141",
+       "text": "2. Workflow understanding",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00144",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00143",
+       "text": "Documented processes rarely show how work truly happens.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00146",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00145",
+       "text": "The real workflow includes tribal knowledge, informal handoffs, local spreadsheets, regulatory approvals, workarounds, and exceptions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00148",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00147",
+       "text": "The partner must map that reality before redesigning it.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00150",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00149",
+       "text": "3. Technical orchestration",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00152",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00151",
+       "text": "Not every problem requires a custom agent.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00154",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00153",
+       "text": "Some workflows can use enterprise copilots. Others require specialized platforms, traditional automation, predictive analytics, or deeper integration with CRM and content systems.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00156",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00155",
+       "text": "The technology should follow the work, the risk, and the required differentiation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00158",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00157",
+       "text": "4. Adoption leadership",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00160",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00159",
+       "text": "Frontline users must participate in design, testing, exception handling, and defining what good performance looks like.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00162",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00161",
+       "text": "In a nutshell, the key tasks are:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00164",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00163",
+       "text": "Audit the workflow. Evaluate the system. Deploy it in real work. Improve it based on evidence.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00166",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00165",
+       "text": "The partner owns the difficult space between a promising idea and sustained use.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00168",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00167",
+       "text": "Start with the outcome, not the tool",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "figure",
+     "_key": "k00169",
+     "alt": "Two Very Different Ways to Apply AI. Tool-first: give every employee a copilot, expect users to know what to ask, produce isolated outputs, measure licenses and logins, add another destination, hope usage creates value; AI added to the existing process. Workflow-first: start with a business outcome, map how the work really happens, provide approved context, connect preparation, execution, and learning, measure readiness and business impact, improve the workflow through evidence; the process redesigned around AI.",
+     "_sourceFile": "img/fdp-tool-first-vs-workflow-first.jpg"
+    },
+    {
+     "_type": "block",
+     "_key": "k00171",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00170",
+       "text": "Consider a typical MedTech product launch.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00173",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00172",
+       "text": "Marketing develops the positioning. Medical affairs reviews the evidence. Training creates courses. Sales leaders conduct launch meetings. Managers reinforce the message. Representatives prepare for customer conversations.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00175",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00174",
+       "text": "Each function completes its part.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00177",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00176",
+       "text": "Yet field execution still varies widely.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00179",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00178",
+       "text": "One representative explains the clinical evidence well but cannot translate it into economic value.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00181",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00180",
+       "text": "Another knows the presentation but struggles when a physician challenges the workflow.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00183",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00182",
+       "text": "A third understands the product but cannot adapt the story for a CFO, service-line leader, or value-analysis committee.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00185",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00184",
+       "text": "The workflow-first response asks a better question:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00187",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00186",
+       "text": "How could AI help the organization produce consistently prepared, practiced, and field-ready representatives?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00189",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00188",
+       "text": "That might lead to a connected readiness workflow in which:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00191",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00190",
+       "text": "Approved evidence becomes persona-specific messaging.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00193",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00192",
+       "text": "Messaging becomes realistic practice scenarios.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00195",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00194",
+       "text": "Practice produces immediate, structured feedback.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00197",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00196",
+       "text": "Feedback reveals recurring skill gaps.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00199",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00198",
+       "text": "Managers receive targeted coaching priorities.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00201",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00200",
+       "text": "Representatives build stronger pre-call plans.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00203",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00202",
+       "text": "Leaders measure readiness before and after launch.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00205",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00204",
+       "text": "That is not simply another AI use case…It is a redesigned commercial workflow.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00207",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00206",
+       "text": "Why healthcare commercial expertise matters",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00209",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00208",
+       "text": "Healthcare Tech commercial work is not generic knowledge work.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00211",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00210",
+       "text": "An answer can be technically correct and still be commercially ineffective, poorly timed, off-strategy, or noncompliant.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00213",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00212",
+       "text": "Clinical nuances matter. Approved claims matter. Customer decisions may involve physicians, administrators, procurement, finance, IT, operations, and patients.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00215",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00214",
+       "text": "An AI system may retrieve the correct evidence but fail to connect it to the stakeholder’s concern.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00217",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00216",
+       "text": "It may recommend an action that does not fit the account’s buying process.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00219",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00218",
+       "text": "It may generate an answer that sounds persuasive but creates unnecessary regulatory risk.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00221",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00220",
+       "text": "The implementation partner must understand the commercial context in which the output will be used.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00223",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00222",
+       "text": "The organizations pulling ahead are redesigning work",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00230",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_type": "link",
+       "_key": "k00224",
+       "href": "https://www.bain.com/insights/the-human-imperative-scaling-ai-across-life-sciences/"
+      },
+      {
+       "_type": "link",
+       "_key": "k00227",
+       "href": "https://www.bain.com/insights/the-human-imperative-scaling-ai-across-life-sciences/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00225",
+       "text": "Bain studied 133 life sciences executives",
+       "marks": [
+        "k00224"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00226",
+       "text": " and found that only 20% of organizations were consistently scaling AI and achieving meaningful, measurable value. (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00228",
+       "text": "Bain",
+       "marks": [
+        "k00227"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00229",
+       "text": ")",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "figure",
+     "_key": "k00231",
+     "alt": "Bar chart, The Difference Is Not the Model. It Is Process Redesign: 69% of successful AI scalers versus 5% of early AI explorers report strong process-redesign capabilities, nearly 14 times more likely. Source: Bain study of 133 life sciences executives.",
+     "_sourceFile": "img/fdp-bain-process-redesign.jpg"
+    },
+    {
+     "_type": "block",
+     "_key": "k00233",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00232",
+       "text": "The most revealing difference was not spending or model sophistication.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00238",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_type": "link",
+       "_key": "k00235",
+       "href": "https://www.bain.com/insights/the-human-imperative-scaling-ai-across-life-sciences/"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00234",
+       "text": "Sixty-nine percent of successful scalers reported strong process-redesign capabilities, compared with only 5% of early explorers. (",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00236",
+       "text": "Bain",
+       "marks": [
+        "k00235"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00237",
+       "text": ")",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00240",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00239",
+       "text": "Leading organizations do not begin by asking:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00242",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00241",
+       "text": "Where can we use AI?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00244",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00243",
+       "text": "They work backward from the outcome:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00246",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00245",
+       "text": "Where is commercial execution breaking down?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00248",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00247",
+       "text": "Which improvement would materially affect the business?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00250",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00249",
+       "text": "How should this workflow operate in an AI-enabled future?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00252",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00251",
+       "text": "Where does human judgment create the most value?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00254",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00253",
+       "text": "What systems, data, and governance are required?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00256",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00255",
+       "text": "Who will remain accountable for the result?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00258",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00257",
+       "text": "What commercial leaders should do now",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "figure",
+     "_key": "k00259",
+     "alt": "A Better Starting Point for Commercial AI, five steps: choose one or two workflows; tie them to measurable outcomes; involve frontline users early; use the right technology mix; assign ownership through adoption. Start with the workflow. Let the technology follow.",
+     "_sourceFile": "img/fdp-what-leaders-should-do-now.jpg"
+    },
+    {
+     "_type": "block",
+     "_key": "k00261",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00260",
+       "text": "Start with one or two important workflows",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00263",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00262",
+       "text": "Long lists of AI use cases create activity without focus.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00265",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00264",
+       "text": "Choose workflows tied to outcomes that leadership already values, such as launch readiness, selling time, content velocity, opportunity conversion, or customer adoption.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00267",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00266",
+       "text": "Measure business impact, not access",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00269",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00268",
+       "text": "Licenses, logins, and pilot counts measure availability.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00271",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00270",
+       "text": "They do not show whether work improved.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00273",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00272",
+       "text": "Track cycle time, output quality, repeat usage, readiness, decision accuracy, conversion, manager capacity, and economic impact.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00275",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00274",
+       "text": "Build change management into the solution",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00277",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00276",
+       "text": "Training should not begin after the technology is finished.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00279",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00278",
+       "text": "Frontline users should help design the workflow, test outputs, identify exceptions, and define trustworthy performance from the beginning.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00281",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00280",
+       "text": "Do not force every problem into one platform",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00283",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00282",
+       "text": "Some workflows belong to enterprise copilots. Others require specialized commercial systems. A few may justify custom development.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00285",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00284",
+       "text": "The architecture should reflect the work rather than a predetermined technology preference.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00287",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00286",
+       "text": "Assign one owner from opportunity through adoption",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00289",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00288",
+       "text": "AI programs often divide responsibility among commercial teams, IT, data, compliance, vendors, and training.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00291",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00290",
+       "text": "Everyone owns a piece.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00293",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00292",
+       "text": "No one owns the result.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00295",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00294",
+       "text": "The missing role is the person or partner accountable for taking the workflow from opportunity identification through measurable adoption.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00297",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00296",
+       "text": "The role Conversia is playing",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00299",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00298",
+       "text": "This deployment gap is also changing our work at Conversia.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00301",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00300",
+       "text": "In some cases, the right answer is a specialized commercial AI platform supporting preparation, practice, content, and coaching.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00303",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00302",
+       "text": "In others, it is configuring tools the organization already owns, redesigning a workflow, establishing governance, or building a practical adoption roadmap.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00305",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00304",
+       "text": "The technology path may differ.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00307",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00306",
+       "text": "The job remains the same: translate commercial priorities into AI-enabled workflows that employees trust and use.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00309",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00308",
+       "text": "For leaders uncertain where to begin, the first conversation may not need to be about software.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00311",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00310",
+       "text": "It may need to be about identifying one important workflow worth rebuilding.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00313",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00312",
+       "text": "AI will not create advantage because your organization has access to intelligence. It will create advantage when that intelligence changes how work gets done.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00315",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00314",
+       "text": "Which commercial workflow in your organization is most ready to be rebuilt?",
+       "marks": []
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "_type": "source",
+     "_key": "k00316",
+     "label": "McKinsey & Company · Scaling gen AI in the life sciences industry",
+     "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/scaling-gen-ai-in-the-life-sciences-industry"
+    },
+    {
+     "_type": "source",
+     "_key": "k00317",
+     "label": "AcuityMD · New research on medical device sales reps using AI",
+     "url": "https://www.acuitymd.com/company/press-releases/new-research-finds-medical-device-sales-reps-using-ai-are-3x-more-likely-to-meet-or-exceed-quota"
+    },
+    {
+     "_type": "source",
+     "_key": "k00318",
+     "label": "PwC · 2026 AI performance study",
+     "url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-performance-study.html"
+    },
+    {
+     "_type": "source",
+     "_key": "k00319",
+     "label": "OpenAI · OpenAI launches the Deployment Company",
+     "url": "https://openai.com/index/openai-launches-the-deployment-company/"
+    },
+    {
+     "_type": "source",
+     "_key": "k00320",
+     "label": "Amazon Web Services · Introducing Forward Deployed Engineering for partners",
+     "url": "https://aws.amazon.com/blogs/apn/introducing-forward-deployed-engineering-for-partners-winning-the-future-of-enterprise-ai/"
+    },
+    {
+     "_type": "source",
+     "_key": "k00321",
+     "label": "Bain & Company · The human imperative: scaling AI across life sciences",
+     "url": "https://www.bain.com/insights/the-human-imperative-scaling-ai-across-life-sciences/"
+    }
+   ],
+   "originalSource": {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/pulse/commercial-healthcare-tech-leaders-unsure-where-start-jose-g-molina-8cu9c/"
+   },
+   "related": [
+    "agentic-sales-marketing-medtech",
+    "ai-experience-problem"
+   ]
+  },
+  "agentic-sales-marketing-medtech": {
+   "metaTitle": "AI-Enabled Sales & Marketing Can Fuel Growth and Speed in MedTech · Conversia AI",
+   "metaDescription": "From AI tools to agentic workflows: a five-step path, a worked example from clinical evidence to field execution, and why the human role stays critical.",
+   "topic": "Marketing",
+   "headline": "AI-Enabled Sales & Marketing Can Fuel Growth and Speed in MedTech… What’s Your Plan?",
+   "body": [
+    {
+     "_type": "block",
+     "_key": "k00323",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00322",
+       "text": "Most healthcare technology companies are doing some sort of AI experimentation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00325",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00324",
+       "text": "But only a few are redesigning workflows with the support of AI. That’s way behind other industries such as tech, media and telecoms.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00327",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00326",
+       "text": "That distinction matters.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00329",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00328",
+       "text": "McKinsey’s April 2026 report, Reinventing marketing workflows with agentic AI, makes a useful point: AI has the potential to power 60% of tasks across the marketing process",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "callout",
+     "_key": "k00330",
+     "text": "McKinsey exhibit: estimated share of work powered by AI across core marketing workflows. See the McKinsey report for the exhibit."
+    },
+    {
+     "_type": "block",
+     "_key": "k00332",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00331",
+       "text": "These estimates align with what I am seeing in my marketing workflows as I run CONVERSIA AI after many years doing those similar the old fashion way.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00334",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00333",
+       "text": "The report also points to potential 10% to 30% revenue growth from hyperpersonalized marketing and 10x to 15x acceleration in campaign creation and execution…Maybe…",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00336",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00335",
+       "text": "The opportunity is bigger than content creation",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00338",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00337",
+       "text": "Many teams are already using AI to draft emails, summarize documents, generate campaign ideas, and create first-pass content.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00340",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00339",
+       "text": "That is definitely helpful…But money is being left on the table.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00342",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00341",
+       "text": "The path from strategy to field execution is complex.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00344",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00343",
+       "text": "A product launch requires approved claims, clinical evidence, customer segmentation, field messaging, sales training, manager coaching, legal review, channel execution, CRM discipline, and market feedback.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00346",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00345",
+       "text": "And these workflows often depend on a combination of meetings, decks, shared drives, email threads, tribal knowledge, and manual coordination.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00348",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00347",
+       "text": "AI can help with individual pieces but the larger opportunity is using AI to make the whole workflow faster, more consistent, and easier to manage.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00350",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00349",
+       "text": "From AI tools to Agentic workflows",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00352",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00351",
+       "text": "The most useful idea in McKinsey’s report is the move from isolated AI tools to agentic workflows.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00354",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00353",
+       "text": "McKinsey describes agentic AI as systems capable of acting and executing multistep processes.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00356",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00355",
+       "text": "Here’s one example of how this could work in practice: turning new clinical evidence into field execution. A new study does not create impact just because it is published.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00358",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00357",
+       "text": "Impact happens when the field can explain it clearly, use it compliantly, and apply it in the right customer conversations. The table below shows how agents could help compress that path while humans stay in control of strategy, judgment, and approval.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "dataTable",
+     "_key": "k00365",
+     "title": "From clinical evidence to field execution",
+     "columns": [
+      "Workflow stage",
+      "AI agents support execution",
+      "Human role",
+      "Output"
+     ],
+     "rows": [
+      {
+       "_type": "tableRow",
+       "_key": "k00359",
+       "cells": [
+        "Evidence intake",
+        "**Knowledge agent** ingests the study, clinical endpoints, approved claims, limitations, IFU context, competitive references, and existing training materials.",
+        "Medical, legal, regulatory, marketing, and training leaders confirm what is approved, accurate, and strategically relevant.",
+        "Evidence brief with approved claims, limitations, key proof points, and guardrails."
+       ]
+      },
+      {
+       "_type": "tableRow",
+       "_key": "k00360",
+       "cells": [
+        "Message translation",
+        "**Content generation agent** creates first drafts of talk tracks, FAQs, objection responses, email follow-ups, and customer-facing summaries.",
+        "Marketing and clinical leaders refine the message for clarity, credibility, and customer relevance.",
+        "Approved messaging framework by audience and use case."
+       ]
+      },
+      {
+       "_type": "tableRow",
+       "_key": "k00361",
+       "cells": [
+        "Stakeholder adaptation",
+        "**Localization agent** adapts the message for physicians, administrators, service-line leaders, value-analysis committees, and other buying influencers.",
+        "Commercial leaders validate whether the message fits each stakeholder’s priorities and decision criteria.",
+        "Stakeholder-specific messaging and field conversation guides."
+       ]
+      },
+      {
+       "_type": "tableRow",
+       "_key": "k00362",
+       "cells": [
+        "Training and practice",
+        "**Training agent** creates role-play scenarios, coaching prompts, manager guides, and knowledge checks based on realistic customer conversations.",
+        "Training and sales leaders review scenarios, define proficiency standards, and coach judgment.",
+        "Rep practice modules, manager coaching guides, and certification criteria."
+       ]
+      },
+      {
+       "_type": "tableRow",
+       "_key": "k00363",
+       "cells": [
+        "Field execution",
+        "**Operations agent** organizes approved assets, routes materials, updates systems, and makes content easy for reps to access in the workflow.",
+        "Sales leaders and managers reinforce adoption, coach to standard, and monitor execution quality.",
+        "Field-ready launch package embedded into daily sales workflows."
+       ]
+      },
+      {
+       "_type": "tableRow",
+       "_key": "k00364",
+       "cells": [
+        "Feedback and optimization",
+        "**Analysis agent** reviews CRM notes, call summaries, objections, usage data, rep questions, and customer feedback.",
+        "Commercial, marketing, and training leaders decide what needs to be updated, reinforced, or escalated.",
+        "Continuous improvement loop for messaging, training, and field execution."
+       ]
+      }
+     ],
+     "numberRows": true,
+     "subtitle": "A human-led, agent-enabled workflow for turning new evidence into commercial impact",
+     "highlightColumn": 3,
+     "note": "**Key idea:** Agents compress the path from evidence to execution. Humans keep strategy, compliance, and judgment firmly in control. Redrawn from the author’s LinkedIn chart."
+    },
+    {
+     "_type": "block",
+     "_key": "k00367",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00366",
+       "text": "So…How Could We Build an Agentic Commercial Organization",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00369",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00368",
+       "text": "McKinsey outlines a practical five-step path for moving from AI experimentation to agentic workflows.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "callout",
+     "_key": "k00370",
+     "text": "McKinsey exhibit: building an agentic marketing organization requires a five-step process. See the McKinsey report for the exhibit."
+    },
+    {
+     "_type": "block",
+     "_key": "k00372",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00371",
+       "text": "1. Map the work in detail",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00374",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00373",
+       "text": "Break priority workflows into specific activities, systems, handoffs, approvals, and bottlenecks.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00376",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00375",
+       "text": "Understand how work actually gets done before redesigning it.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00378",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00377",
+       "text": "2. Define the agent archetypes",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00380",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00379",
+       "text": "Identify which parts of the work require agents that create, retrieve, adapt, analyze, plan, or execute.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00382",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00381",
+       "text": "Use archetypes to avoid random, one-off AI use cases.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00384",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00383",
+       "text": "3. Determine the specific agents needed",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00386",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00385",
+       "text": "Define modular agents that can support multiple workflows.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00388",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00387",
+       "text": "Build for reuse, not just isolated tasks.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00390",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00389",
+       "text": "4. Redesign the future-state workflow",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00392",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00391",
+       "text": "Clarify where humans stay in control of strategy, judgment, brand, compliance, and approval.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00394",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00393",
+       "text": "Let agents handle repeatable execution and coordination.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00396",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00395",
+       "text": "5. Prioritize rollout in waves",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00398",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00397",
+       "text": "Start with high-value workflows where speed, consistency, and adoption matter.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00400",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00399",
+       "text": "Expand as the organization builds confidence, governance, and technical readiness.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00402",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00401",
+       "text": "Here are some examples in Med Tech.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00404",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00403",
+       "text": "The Human Role Changes, but stays as critical as ever.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00406",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00405",
+       "text": "Agentic AI does not remove the need for strong marketing, medical, training, and commercial leaders.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00408",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00407",
+       "text": "It changes where their time should go.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00410",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00409",
+       "text": "In the old model, too much human effort gets absorbed by searching for information, recreating materials, coordinating handoffs, and chasing feedback.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00412",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00411",
+       "text": "In the new model, agents can take on more of that repeatable execution.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00414",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00413",
+       "text": "But humans still own the work that matters most:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00417",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00415",
+       "text": "Judgment:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00416",
+       "text": " Is this the right message for this customer, market, and moment?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00420",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00418",
+       "text": "Compliance:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00419",
+       "text": " Is the claim approved, accurate, and appropriately used?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00423",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00421",
+       "text": "Strategy:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00422",
+       "text": " Does this support the commercial objective?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00426",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00424",
+       "text": "Customer understanding:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00425",
+       "text": " Will this resonate with physicians, administrators, or buying committees?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00429",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00427",
+       "text": "Quality:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00428",
+       "text": " Is the output clear, credible, and field-ready?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00432",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00430",
+       "text": "Accountability:",
+       "marks": [
+        "strong"
+       ]
+      },
+      {
+       "_type": "span",
+       "_key": "k00431",
+       "text": " Are we comfortable putting this in front of the market?",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00434",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00433",
+       "text": "That is especially important in healthcare technology.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00436",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00435",
+       "text": "AI can help compress the path from insight to execution. But it cannot replace the experience required to know what should be said, what should not be said, and what will actually help a rep succeed in a real customer conversation.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00438",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00437",
+       "text": "The future is not human or AI… It is human judgment with much better execution leverage.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00440",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00439",
+       "text": "The leadership implication",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00442",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00441",
+       "text": "The opportunity is building a commercial engine that moves faster, learns faster, and executes more consistently.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00444",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00443",
+       "text": "The potential benefits are meaningful:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00446",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00445",
+       "text": "Faster launches and onboarding",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00448",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00447",
+       "text": "Higher win rates",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00450",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00449",
+       "text": "More consistent messaging and execution",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00452",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00451",
+       "text": "Quicker response to customer signals",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00454",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00453",
+       "text": "And therefore revenue growth and market share… But those benefits do not come from adding another AI tool.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00456",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00455",
+       "text": "They come from redesigning the workflows.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00458",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00457",
+       "text": "This is the work I’m spending more time helping healthcare technology companies think through: where AI can create real commercial leverage, which workflows are worth redesigning first, and how to keep human judgment, compliance, and field execution at the center.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00460",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00459",
+       "text": "The companies that get this right will not start with the tool. They will start with the work that matters most.",
+       "marks": []
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "_type": "source",
+     "_key": "k00461",
+     "label": "McKinsey & Company · Reinventing marketing workflows with agentic AI (April 2026)"
+    }
+   ],
+   "originalSource": {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/pulse/ai-enabled-sales-marketing-can-fuel-growth-speed-medtech-molina-ubeje/"
+   },
+   "related": [
+    "forward-deployed-partner",
+    "annual-sales-meeting-seven-figure-bet"
+   ]
+  },
+  "ai-experience-problem": {
+   "metaTitle": "AI Is Not a Tooling Problem. It’s an Experience Problem. · Conversia AI",
+   "metaDescription": "Why reps don’t use generic copilots, and the two things leaders seeing impact do differently.",
+   "topic": "Perspective",
+   "headline": "AI Is Not a Tooling Problem. It’s an Experience Problem.",
+   "body": [
+    {
+     "_type": "block",
+     "_key": "k00465",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00462",
+       "text": "Most commercial leaders in healthcare tech aren’t struggling to scale AI.\nThey haven’t actually deployed it.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00467",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00466",
+       "text": "Despite billions in investment across the economy, AI is still not hitting the top line in healthcare tech.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00469",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00468",
+       "text": "Not because the models aren’t good enough.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00471",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00470",
+       "text": "Because what’s been deployed… isn’t built for how real commercial work happens.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00473",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00472",
+       "text": "We’ve taken powerful technology and reduced it to:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00475",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00474",
+       "text": "glorified search bars",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00477",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00476",
+       "text": "generic “copilots”",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00479",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00478",
+       "text": "tools that reset to zero every time",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00481",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00480",
+       "text": "And then we wonder why reps don’t use them.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00483",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00482",
+       "text": "If your AI requires effort to be useful, it will not be used.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00485",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00484",
+       "text": "And if it’s not used, it will never drive revenue.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00487",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00486",
+       "text": "The leaders who are actually seeing impact are not deploying “more AI.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00489",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00488",
+       "text": "They are making it easy to use…Reps are not prompt engineers. If there is a lot to “figure out”, the adoption dies.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00491",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00490",
+       "text": "They sustain context so AI stays relevant over time. It understands the user, workflows, playbooks, products, and accounts.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00493",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00492",
+       "text": "It operates as a system, not a session.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00495",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00494",
+       "text": "This is the shift most organizations are missing:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00499",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00496",
+       "text": "AI is not a tooling problem. It’s an experience problem.\nAnd that distinction is the difference between:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00501",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00500",
+       "text": "pilots that stall",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00503",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00502",
+       "text": "and systems that actually move revenue",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00505",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00504",
+       "text": "So the real question is:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00509",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00506",
+       "text": "Are you deploying AI tools…\nOr redesigning how your commercial teams execute?",
+       "marks": []
+      }
+     ]
+    }
+   ],
+   "originalSource": {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/posts/josegmolina_generativeai-lifesciences-commercialstrategy-share-7454548748409573376-2GFV/"
+   },
+   "related": [
+    "forward-deployed-partner",
+    "agentic-sales-marketing-medtech"
+   ]
+  },
+  "annual-sales-meeting-seven-figure-bet": {
+   "metaTitle": "Your Annual Sales Meeting Is a Seven-Figure Bet · Conversia AI",
+   "metaDescription": "Why annual sales meeting impact fades by March, five evidence-based practices that make it stick, and a Monday-after checklist.",
+   "topic": "Sales readiness",
+   "headline": "Your Annual Sales Meeting Is a Seven-Figure Bet",
+   "body": [
+    {
+     "_type": "block",
+     "_key": "k00511",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00510",
+       "text": "Your annual sales meeting can easily become a seven-figure bet. Not just because of flights, venues, and production. Because you pause selling to rewire behavior.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00513",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00512",
+       "text": "Ballrooms fill. Awards get handed out. Leaders cast vision. Teams leave energized.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00515",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00514",
+       "text": "Then the field hits Monday. Territories do what territories always do. Objections return. Time compresses. Old habits creep back.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00517",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00516",
+       "text": "So the question is not, “Was it a good meeting?” The real question is, “Did it change execution?”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00519",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00518",
+       "text": "The bill is bigger than the venue",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00521",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00520",
+       "text": "Direct annual sales meeting costs often land around $4k-5K per field team member.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00523",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00522",
+       "text": "Now add the bigger cost. Several selling days off territory for every rep and manager. That is the part most orgs feel in Q1, but not in the cost budget.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00525",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00524",
+       "text": "This meeting is a capital investment. You do not judge it by the applause. You should judge it by sustained field behavior in March and April.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00527",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00526",
+       "text": "Why impact fades faster than we expect",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00529",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00528",
+       "text": "Most leaders know the forgetting curve. Humans forget quickly when learning is delivered in one dense burst.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00531",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00530",
+       "text": "High confidence right after training is a mirage.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "figure",
+     "_key": "k00532",
+     "title": "The forgetting curve and the spacing effect",
+     "alt": "Illustrative chart: the forgetting curve. After a single training event, retention drops steeply within days. Spaced review sessions at about day 2, day 7, and day 30 restore retention each time and the curve decays more slowly after each review.",
+     "_sourceFile": "forgetting-curve.svg",
+     "note": "Illustrative, after Ebbinghaus. Redrawn for conversia-ai.io."
+    },
+    {
+     "_type": "block",
+     "_key": "k00534",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00533",
+       "text": "A multi-day kickoff is classic massed learning. Energy is high, but retention is fragile. Reinforcement turns inspiration into consistent execution.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00536",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00535",
+       "text": "What high-performing teams do after Annual Sales Meeting",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00538",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00537",
+       "text": "The ASM is just the launch. The program is the 6-to-8 weeks after.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00540",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00539",
+       "text": "1) Choose fewer plays and go deeper",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00542",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00541",
+       "text": "Pick 3 plays that matter most this quarter. Examples: defend value, expand utilization, navigate access, win against a new competitor. Clarity beats coverage.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00544",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00543",
+       "text": "2) Use spaced practice, not one-and-done training",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00546",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00545",
+       "text": "Reps need short, repeated practice over time. Spacing improves long-term retention compared with cramming.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00548",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00547",
+       "text": "3) Drive conviction through Active Engagement",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00550",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00549",
+       "text": "Ask reps to pull the message from memory, early and often. Quizzes, role plays, and “teach it back” moments beat passive review.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00552",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00551",
+       "text": "4) Show worked examples, then vary the scenarios",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00554",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00553",
+       "text": "Give a gold-standard talk track with the “why” behind each move. Then practice variations: different physicians, different pushbacks, different constraints. This builds judgment, not just scripts.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00556",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00555",
+       "text": "5) Make feedback fast and specific",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00558",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00557",
+       "text": "Feedback works best when it is actionable and close to the attempt. Focus on the move, not the person. Example: “You anchored value before price. Do that again.”",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "stepsList",
+     "_key": "k00564",
+     "title": "Turn annual sales meetings into sustained execution: evidence-based practices",
+     "steps": [
+      {
+       "_type": "step",
+       "_key": "k00559",
+       "title": "Move from “massed” to “spaced” practice",
+       "text": "Prevent rapid forgetting by introducing core concepts at the meeting, then reinforcing them with spaced micro-learning and practice over time."
+      },
+      {
+       "_type": "step",
+       "_key": "k00560",
+       "title": "Translate strategy with worked examples",
+       "text": "Use varied worked examples and cognitive modeling to reveal both what experts do and how they think across different contexts."
+      },
+      {
+       "_type": "step",
+       "_key": "k00561",
+       "title": "Align the field via interleaving",
+       "text": "Use side-by-side comparisons and interleaved practice across scenarios so reps learn when to apply each play, not just repeat it."
+      },
+      {
+       "_type": "step",
+       "_key": "k00562",
+       "title": "Provide explanatory feedback",
+       "text": "Replace self-focused praise with task-based feedback that clarifies why specific behaviors work to reduce cognitive load."
+      },
+      {
+       "_type": "step",
+       "_key": "k00563",
+       "title": "Build conviction through role-play",
+       "text": "Move reps from passive listening to active sense-making by forcing them to teach strategies and explain their decisions through role play."
+      }
+     ],
+     "note": "Redrawn from the author’s LinkedIn chart."
+    },
+    {
+     "_type": "block",
+     "_key": "k00566",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00565",
+       "text": "The Monday-after-ASM checklist",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00568",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00567",
+       "text": "Use this as a simple operational plan:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00570",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00569",
+       "text": "Confirm the 3 plays and the success metrics.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00572",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00571",
+       "text": "Schedule 10-minute weekly practice for 6 weeks.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00574",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00573",
+       "text": "Require two role plays per rep per week, with varied scenarios.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00576",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00575",
+       "text": "Build a lightweight certification: pass once, then refresh monthly.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00578",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00577",
+       "text": "Give managers a coaching view: who practiced, where they struggled, what to reinforce.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00580",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00579",
+       "text": "Why 2026 changes the equation",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00582",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00581",
+       "text": "Until recently, reinforcement at scale was expensive. It required heroic manager time. It required consistency across regions.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00584",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00583",
+       "text": "AI reduces that friction. It can deliver:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00586",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00585",
+       "text": "On-demand lifelike realistic role play with instant feedback",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00588",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00587",
+       "text": "AI powered conversational lessons that adapt to every skill level.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00590",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00589",
+       "text": "Pre-call plan gold standards tied to your playbook.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00592",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00591",
+       "text": "On-brand answers to clinical, technical, and competitive questions instantly.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00594",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00593",
+       "text": "It can also give leaders visibility into skill gaps and readiness.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00596",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00595",
+       "text": "This is where tools like Conversia can help. By making the investment show up in field conversations, week after week.",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00598",
+     "style": "h2",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00597",
+       "text": "The question for commercial and training leaders",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00600",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00599",
+       "text": "What are you doing after ASM to make execution stick through Q2?",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00602",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00601",
+       "text": "If you want, reply with your top play this quarter. I will share ten use cases for AI that winning teams are using now",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00604",
+     "style": "h3",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00603",
+       "text": "Sources for the curious:",
+       "marks": []
+      }
+     ]
+    },
+    {
+     "_type": "block",
+     "_key": "k00608",
+     "style": "normal",
+     "markDefs": [
+      {
+       "_type": "link",
+       "_key": "k00606",
+       "href": "https://www.amazon.com/Evidence-Based-Training-Methods-Guide-Professionals/dp/194903657X"
+      }
+     ],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00605",
+       "text": "Evidence-Based Training Methods: A Guide for Training Professionals Ruth Colvin Clark ",
+       "marks": []
+      },
+      {
+       "_type": "span",
+       "_key": "k00607",
+       "text": "link",
+       "marks": [
+        "k00606"
+       ]
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00610",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00609",
+       "text": "Cepeda et al. (2006) on distributed practice (spacing).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00612",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00611",
+       "text": "Roediger and Karpicke (2006) on test-enhanced learning (retrieval).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00614",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00613",
+       "text": "Hattie and Timperley (2007) on the power of feedback.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00616",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00615",
+       "text": "Sweller and Cooper (1985) on worked examples.",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    },
+    {
+     "_type": "block",
+     "_key": "k00618",
+     "style": "normal",
+     "markDefs": [],
+     "children": [
+      {
+       "_type": "span",
+       "_key": "k00617",
+       "text": "SKO cost ranges: BigTinCan (2024), TeamOut (2025).",
+       "marks": []
+      }
+     ],
+     "listItem": "bullet",
+     "level": 1
+    }
+   ],
+   "originalSource": {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/pulse/your-annual-sales-meeting-seven-figure-bet-jose-g-molina-qdqnf/"
+   },
+   "related": [
+    "forward-deployed-partner",
+    "agentic-sales-marketing-medtech"
+   ]
+  }
+ },
+ "author": {
+  "name": "Jose Molina",
+  "bio": "Founder and CEO, Conversia AI. 20+ years leading product, marketing, and commercial teams at Johnson & Johnson, Medtronic, Fresenius Medical Care / NxStage, and GE Healthcare.",
+  "role": "Founder and CEO, Conversia AI",
+  "link": {
+   "text": "About Conversia",
+   "href": "#about-page"
+  }
+ },
+ "cta": {
+  "title": "Start with one workflow worth rebuilding.",
+  "description": "Bring us one commercial priority. We will show where AI and your company intelligence could make the biggest difference.",
+  "button": {
+   "text": "Explore AI Opportunities",
+   "href": "#contact?intent=opportunity&source=resources-forward-deployed-partner&section=closing"
+  }
+ },
+ "ctaHrefs": [
+  "#contact?intent=opportunity&source=resources-forward-deployed-partner&section=closing",
+  "#contact?intent=opportunity&source=resources-agentic-sales-marketing-medtech&section=closing",
+  "#contact?intent=opportunity&source=resources-ai-experience-problem&section=closing",
+  "#contact?intent=opportunity&source=resources-annual-sales-meeting-seven-figure-bet&section=closing"
+ ]
+}

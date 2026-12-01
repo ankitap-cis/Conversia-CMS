@@ -1,56 +1,35 @@
 import Image from "next/image";
-import { Layers } from "lucide-react";
+import Icon from "@/components/Icon";
+import Container from "@/components/ui/Container";
+import SectionHeading from "@/components/ui/SectionHeading";
+import styles from "./Home.module.css";
 
-const WorkFlowSection = ({ data }) => {
+export default function WorkFlowSection({ data }) {
   if (!data) return null;
-
   const { title, description, diagram, diagramAlt, swipeHint, foundationLabel } = data;
 
   return (
-    <section className="bg-[#f0eef4] py-16 md:py-24">
-      {/* replaces <Container wide> */}
-      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-
-        {/* replaces <SectionHeading centered /> */}
-        <header className="mx-auto max-w-3xl text-center">
-          <h2 className="text-3xl tracking-tight text-purple-900 md:text-4xl">
-            {title}
-          </h2>
-          {description && (
-            <p className="mt-4 text-base text-slate-600 md:text-lg">
-              {description}
-            </p>
-          )}
-        </header>
-
+    <section className="surface-subtle">
+      <Container wide>
+        <SectionHeading centered title={title} description={description?.trim()} />
         {diagram?.url && (
-          <div className="mt-10 overflow-x-auto rounded-2xl bg-white shadow-sm">
-            <Image
-              className="h-auto w-full min-w-180"
-              src={diagram.url}
-              alt={diagramAlt || ""}
-              width={diagram.width || 1500}
-              height={diagram.height || 850}
-              sizes="(max-width: 768px) 720px, 1200px"
-            />
-          </div>
+          <Image
+            className={styles.diagram}
+            src={diagram.url}
+            alt={diagramAlt || ""}
+            width={diagram.width || 1500}
+            height={diagram.height || 850}
+            sizes="(max-width: 768px) 720px, 1200px"
+          />
         )}
-
-        {swipeHint && (
-          <p className="mt-3 text-center text-sm text-slate-500 md:hidden">
-            {swipeHint}
-          </p>
-        )}
-
+        {swipeHint && <p className={styles.swipe}>{swipeHint}</p>}
         {foundationLabel && (
-          <p className="mx-auto mt-6 flex w-full max-w-5xl items-center justify-center gap-2 rounded-full bg-[#fbf3e1] px-4 py-2 text-xs font-bold uppercase tracking-wider text-amber-800">
-            <Layers className="h-4 w-4" />
+          <p className={styles.foundationLabel}>
+            <Icon name="layers" />
             {foundationLabel}
           </p>
         )}
-      </div>
+      </Container>
     </section>
   );
-};
-
-export default WorkFlowSection;
+}
