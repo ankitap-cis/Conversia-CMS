@@ -2,7 +2,17 @@ import { groq } from "next-sanity";
 
 export const homePageQuery = groq`
   *[_type == "homePage" && _id == "homePage"][0] {
-    seo,
+   title,
+    seo {
+      meta_title,
+      meta_description,
+      canonical_url,
+      robots,
+      og_title,
+      og_description,
+      "og_image": og_image.asset->url,
+      schema_json
+    },
     sections[] {
       _type,
       _key,

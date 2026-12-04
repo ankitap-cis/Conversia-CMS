@@ -12,6 +12,12 @@ export const homePageType = defineType({
   ],
   fields: [
     defineField({
+      name: 'title',
+      title: 'Title',
+      type: 'string',
+      initialValue: 'Home Page',
+    }),
+    defineField({
       name: 'sections',
       title: 'Homepage Sections',
       type: 'array',
@@ -29,8 +35,13 @@ export const homePageType = defineType({
         { type: 'ctaSection' },
       ],
     }),
-    defineField({ name: 'seo', title: 'SEO', type: 'seo', group: 'seo' }),
+    defineField({
+      name: 'seo',
+      title: 'SEO',
+      type: 'seo',
+    }),
   ],
+
   preview: {
     prepare: () => ({ title: 'Home Page' }),
   },
